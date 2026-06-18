@@ -1,0 +1,255 @@
+{{WLE India list row
+| item = [[:d:Q4693837|Q4693837]]
+| itemlabel = Agri-Horticultural Society of India
+| image = [[File:Garden - Agri-Horticultural Society of India - Alipore - Kolkata 2013-02-10 4805.JPG|center|128px]]
+| commonscat = Agri Horticultural Society of India
+| desc = horticultural society and flower garden in Kolkata, India
+| place = Ward No. 74, Kolkata Municipal Corporation
+| coordinates = {{Inline coordinates|22.5282|88.3333|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q118107423|Q118107423]]
+| itemlabel = Menjor Multipurpose Research Centre and Unity Park
+| image = [[File:A traditional Meitei temple dedicated to God Pakhangba in the MMRC & Unity Park (Menjor Multipurpose Research Centre and Unity Park), Khangabok, Thoubal district, Kangleipak (Manipur).jpg|center|128px]]
+| commonscat = Menjor Multipurpose Research Centre and Unity Park
+| desc = research centre and unity park in Manipur, India
+| place = Thoubal district<br/>[[:Category:Khangabok|Khangabok]]<br/>[[Manipur]]
+| coordinates = {{Inline coordinates|24.61895|94.01788|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q63252700|Q63252700]]
+| itemlabel = Gurukula Botanical Sanctuary
+| desc = [[Botanical garden|botanical garden]] in [[India]], from 1981
+| coordinates = {{Inline coordinates|11.820987|75.844865|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q97487028|Q97487028]]
+| itemlabel = Empress Botanical Garden
+| image = [[File:Empress GArden (67).JPG|center|128px]]
+| commonscat = Empress Botanical Garden
+| desc = botanical garden in Pune, Maharashtra
+| place = [[पुणे|Pune]]
+| coordinates = {{Inline coordinates|18.512216|73.897786|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q4726558|Q4726558]]
+| itemlabel = Aligarh Fort
+| image = [[File:Aligarh fort, Aligarh.jpg|center|128px]]
+| desc = Historic structure in Aligarh, Uttar Pradesh, India
+| coordinates = {{Inline coordinates|27.928468|78.057113|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7423040|Q7423040]]
+| itemlabel = Saramsa Garden
+| desc = botanical Garden in Sikkim, India
+| place = Pakyong district
+| coordinates = {{Inline coordinates|27.277|88.595|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q16931977|Q16931977]]
+| itemlabel = Narendra Narayan Park
+| desc = botanical garden in India
+| place = [[পশ্চিমবঙ্গ|West Bengal]]
+}}
+{{WLE India list row
+| item = [[:d:Q136261099|Q136261099]]
+| itemlabel = Hortus Malabaricus Botanical Garden and Research Institute
+| desc = [[Botanical garden|botanical garden]] in [[Cheruthuruthi]], [[India]]
+| place = [[:Category:Cheruthuruthi|Cheruthuruthi]]
+| coordinates = {{Inline coordinates|10.729492|76.263402|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q134284624|Q134284624]]
+| itemlabel = Kokernag Botanical Garden
+| image = [[File:Botanical garden kokernag 9.jpg|center|128px]]
+| commonscat = Botanical Garden, Kokernag
+| desc = park in Kokernag, Jammu and Kashmir, India
+| place = [[:Category:Kokernag|Kokernag]]
+| coordinates = {{Inline coordinates|33.586944|75.2975|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q20892053|Q20892053]]
+| itemlabel = Indian Zoos and Botanical Gardens
+| desc = Wikivoyage travel topic
+}}
+{{WLE India list row
+| item = [[:d:Q5589082|Q5589082]]
+| itemlabel = Government Rose Garden
+| image = [[File:Papagena rose ooty gardens.jpg|center|128px]]
+| commonscat = Government Rose Garden
+| desc = rose garden in Ooty, Tamil Nadu, India
+| coordinates = {{Inline coordinates|11.406111|76.708611|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7517208|Q7517208]]
+| itemlabel = Sim's Park, Coonoor
+| commonscat = Sim's Park, Coonoor
+| desc = botanical garden in Tamil Nadu, India
+| coordinates = {{Inline coordinates|11.355361|76.800556|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q927658|Q927658]]
+| itemlabel = Lloyd's Botanical Garden
+| image = [[File:Darjeeling Botanical Garden.jpg|center|128px]]
+| desc = botanical garden
+| place = [[दार्जिलिङ|Darjeeling]]
+| coordinates = {{Inline coordinates|27.0446|88.2629|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q96050421|Q96050421]]
+| itemlabel = Biodiversity Park, Visakhapatnam
+| commonscat = Biodiversity Park, Visakhapatnam
+| desc = park in Andhra Pradesh, India
+| coordinates = {{Inline coordinates|17.72903|83.336432|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q65933898|Q65933898]]
+| itemlabel = Auroville Botanical Gardens
+| commonscat = Auroville Botanical Gardens
+| desc = botanical garden in India
+| place = Viluppuram district
+| coordinates = {{Inline coordinates|11.986667|79.807222|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7260229|Q7260229]]
+| itemlabel = Punit Van
+| desc = [[Botanical garden|botanical garden]] in [[Gandhinagar]], [[India]]
+| place = Gandhinagar
+| coordinates = {{Inline coordinates|23.21685|72.66772|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q16313731|Q16313731]]
+| itemlabel = Pondicherry Botanical Garden
+| commonscat = Pondicherry Botanical Garden
+| desc = [[Botanical garden|botanical garden]] in [[Pondicherry]], [[India]]
+| place = [[Pondicherry]]
+| coordinates = {{Inline coordinates|11.9249|79.8229|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3346386|Q3346386]]
+| itemlabel = Acharya Jagadish Chandra Bose Indian Botanic Garden
+| image = [[File:Kolkata botanical garden pathway.jpg|center|128px]]
+| commonscat = Acharya Jagadish Chandra Bose Indian Botanic Garden
+| desc = botanic garden
+| place = [[হাওড়া|Howrah]]
+| coordinates = {{Inline coordinates|22.560556|88.286944|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q5792262|Q5792262]]
+| itemlabel = Tropical Botanical Garden and Research Institute
+| image = [[File:Strangler fig kerala.jpg|center|128px]]
+| commonscat = Jawaharlal Nehru Tropical Botanic Garden and Research Institute
+| desc = botany research institute in India
+| place = [[Thiruvananthapuram]]
+| coordinates = {{Inline coordinates|8.5036|76.9521|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q85783632|Q85783632]]
+| itemlabel = Mango Meadows
+| image = [[File:Mango-meadows-meenoottupalam.jpg|center|128px]]
+| commonscat = Mango Meadows Agricultural Theme Park
+| desc = place in Kerala, India
+| place = [[:Category:Kaduthuruthy|Kaduthuruthy]]
+| coordinates = {{Inline coordinates|9.743778|76.472111|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q107349431|Q107349431]]
+| itemlabel = Malabar Botanical Garden and Institute for Plant Sciences
+| desc = Indian botanical garden
+| coordinates = {{Inline coordinates|11.2375|75.8275|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q63252698|Q63252698]]
+| itemlabel = Pampavana Garden
+| desc = [[Botanical garden|botanical garden]] in [[India]]
+}}
+{{WLE India list row
+| item = [[:d:Q976405|Q976405]]
+| itemlabel = Government Botanical Garden
+| image = [[File:Botanical Gardens - Ootacamund (Ooty) - India 03.JPG|center|128px]]
+| commonscat = Government Botanical Garden
+| desc = botanical garden
+| place = Ooty
+| coordinates = {{Inline coordinates|11.418752|76.711038|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q6434103|Q6434103]]
+| itemlabel = Kotla Vijayabhaskara Reddy Botanical Gardens
+| image = [[File:Green Bee-eater (Merops orientalis) in Hyderabad, AP W IMG 1351.jpg|center|128px]]
+| commonscat = Kotla Vijayabhaskara Reddy Botanical Garden
+| desc = botanical garden in Cyberabad, Telangana, India
+| place = [[హైదరాబాద్ / حیدرآباد|Hyderabad]]
+| coordinates = {{Inline coordinates|17.455|78.357|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q17495732|Q17495732]]
+| itemlabel = Jawaharlal Nehru Memorial Botanical Garden
+| image = [[File:Bot garden flower.jpg|center|128px]]
+| commonscat = Jawaharlal Nehru Memorial Botanical Garden
+| desc = botanical garden in India
+| place = Srinagar
+| coordinates = {{Inline coordinates|34.093|74.882|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q87771516|Q87771516]]
+| itemlabel = Ekamra Kanan
+| desc = botanical garden in Bhubaneswar, Odisha, India
+| place = Khordha district
+| coordinates = {{Inline coordinates|20.303958|85.803564|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q130407167|Q130407167]]
+| itemlabel = Subhas Chandra Garden
+| desc = botanic gardens at Saharanpur in northern India
+| place = Saharanpur district
+| coordinates = {{Inline coordinates|29.93417|77.503645|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q124730062|Q124730062]]
+| itemlabel = Nativeplants Botanical Garden
+| image = [[File:Callicarpa tomentosa Nativeplants Botanical Garden.jpg|center|128px]]
+| commonscat = Nativeplants Botanical Garden
+| desc = botanical garden in Kerala, India
+| place = Kannur district
+| coordinates = {{Inline coordinates|12.130556|75.520556|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q200711|Q200711]]
+| itemlabel = Lalbagh Botanical Garden, Bangalore
+| image = [[File:Entry gate of Lalbagh.jpg|center|128px]]
+| commonscat = Lalbagh Botanical Garden
+| desc = botanical garden in Bangalore, India
+| place = [[Bengaluru - ಬೆಂಗಳೂರು|Bengaluru]]
+| coordinates = {{Inline coordinates|12.95|77.59|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q5926617|Q5926617]]
+| itemlabel = Botanical Gardens Hyderabad
+| image = [[File:1024 Blumennessel. Coleus Blumei Hybride-1874.jpg|center|128px]]
+| commonscat = Kotla Vijayabhaskara Reddy Botanical Garden
+| desc = [[Botanical garden|botanical garden]] in [[India]]
+| coordinates = {{Inline coordinates|17.385|78.4866|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q4731647|Q4731647]]
+| itemlabel = Kanpur Zoological Park
+| image = [[File:Kanpur Zoological Park (97640).jpg|center|128px]]
+| commonscat = Kanpur Zoo
+| desc = zoo in Kanpur, India
+| coordinates = {{Inline coordinates|26.502922|80.303403|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q111913052|Q111913052]]
+| itemlabel = Kohima Botanical Garden
+| desc = Indian landmark
+| coordinates = {{Inline coordinates|25.649353|94.099215|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q15068112|Q15068112]]
+| itemlabel = Madhavaram botanical garden
+| image = [[File:Aerial view of Madhavaram botanical garden 02.jpg|center|128px]]
+| commonscat = Madhavaram botanical garden
+| desc = botanical garden in Chennai, India
+| place = [[:Category:Madhavaram, Chennai|Madhavaram]]
+| coordinates = {{Inline coordinates|13.149122|80.242935|display=inline}}
+}}

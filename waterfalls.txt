@@ -1,0 +1,2433 @@
+{{WLE India list row
+| item = [[:d:Q38397|Q38397]]
+| image = [[File:Shivanasamudra Falls (August 2018) 2.jpg|center|128px]]
+| commonscat = Shivanasamudra Falls
+| desc = waterfalls on the Kaveri River in India
+| place = [[ಕರ್ನಾಟಕ|Karnataka]]
+| coordinates = {{Inline coordinates|12.3|77.283333|display=inline}}<br/>{{Inline coordinates|12.294|77.168|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37841|Q37841]]
+| desc = waterfall
+| coordinates = {{Inline coordinates|19.063056|73.051111|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2722748|Q2722748]]
+| image = [[File:Marble Rocks, MP, India.jpg|center|128px]]
+| commonscat = Marble Rocks
+| desc = gorge and fall of the Narmada River
+| place = [[:Category:Bhedaghat|Bhedaghat]]
+| coordinates = {{Inline coordinates|23.1312|79.7965|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q38797|Q38797]]
+| image = [[File:Barehipani Falls.jpg|center|128px]]
+| commonscat = Barehipani Falls
+| desc = waterfall in Odisha, India
+| place = Mayurbhanj district
+| coordinates = {{Inline coordinates|21.933576|86.380343|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q38379|Q38379]]
+| image = [[File:Rattail falls.jpg|center|128px]]
+| commonscat = Thalaiyar Falls
+| desc = waterfall in Tamil Nadu, India
+| place = Kodaikanal
+| coordinates = {{Inline coordinates|10.223889|77.598611|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q382737|Q382737]]
+| image = [[File:Talakona Waterfalls near Tirupati India.jpg|center|128px]]
+| commonscat = Talakona
+| desc = waterfall in India
+| place = Yerravaripalem
+| coordinates = {{Inline coordinates|13.811667|79.215556|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q4716000|Q4716000]]
+| image = [[File:Amboli5.jpg|center|128px]]
+| commonscat = Amboli, Sindhudurg
+| desc = Hill station in Maharashtra, India
+| place = Sindhudurg district
+| coordinates = {{Inline coordinates|15.9625|73.997778|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q6375046|Q6375046]]
+| commonscat = Kataldhar lonavla
+| desc = waterfall in Maharashtra, India
+| coordinates = {{Inline coordinates|18.814713|73.403328|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37694|Q37694]]
+| image = [[File:TelharFallKaimurBihar.jpg|center|128px]]
+| desc = waterfall
+| place = Kaimur district
+| coordinates = {{Inline coordinates|24.832635|83.530961|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37545|Q37545]]
+| image = [[File:Doodhsagar Fall.jpg|center|128px]]
+| commonscat = Dudhsagar Falls
+| desc = tiered waterfall located on the Mandovi River in the Indian state of Goa
+| place = [[Goa]]<br/>[[ಕರ್ನಾಟಕ|Karnataka]]
+| coordinates = {{Inline coordinates|15.312769|74.314161|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q38180|Q38180]]
+| image = [[File:Sanaghagara Kendujhar.jpg|center|128px]]
+| commonscat = Sanaghagara Waterfall
+| desc = waterfall in Odisha, India
+| place = Kendujhar district
+| coordinates = {{Inline coordinates|21.632792|85.55688|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37705|Q37705]]
+| desc = waterfall
+| place = Coimbatore district
+}}
+{{WLE India list row
+| item = [[:d:Q37894|Q37894]]
+| image = [[File:Ullakaarvi1.jpg|center|128px]]
+| desc = waterfall
+| place = Nagercoil
+}}
+{{WLE India list row
+| item = [[:d:Q37805|Q37805]]
+| desc = waterfall
+| place = Virudhunagar district
+}}
+{{WLE India list row
+| item = [[:d:Q3631209|Q3631209]]
+| image = [[File:Nohkalikai fall.JPG|center|128px]]
+| commonscat = Nohkalikai Falls
+| desc = waterfall in Meghalaya, India
+| place = East Khasi Hills district
+| coordinates = {{Inline coordinates|25.275519|91.686681|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37345|Q37345]]
+| desc = waterfall
+| place = Latehar district
+| coordinates = {{Inline coordinates|23.53155|84.24591|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q5403702|Q5403702]]
+| image = [[File:Ethipothala water falls.JPG|center|128px]]
+| commonscat = Ethipothala Falls
+| desc = waterfalls in Andhra Pradesh, India
+| place = Macharla mandal
+| coordinates = {{Inline coordinates|16.53714|79.40664|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q38377|Q38377]]
+| image = [[File:പാലരുവി വെള്ളച്ചാട്ടം.JPG|center|128px]]
+| commonscat = Palaruvi Falls
+| desc = waterfall in Kerala, India
+| place = [[:Category:Aryankavu|Aryankavu]]
+| coordinates = {{Inline coordinates|8.980262|77.164089|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q6352357|Q6352357]]
+| commonscat = Kalhatti Falls (Ooty)
+| desc = waterfalls in Tamil Nadu, India
+| place = [[:Category:Sholur|Sholur]]
+| coordinates = {{Inline coordinates|11.479167|76.679444|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37924|Q37924]]
+| image = [[File:Thirparappu waterfalls in Thamilnadu (27957).jpg|center|128px]]
+| commonscat = Thirparappu Waterfalls
+| desc = waterfall in India
+| place = Thirparappu
+| coordinates = {{Inline coordinates|8.391333|77.259444|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7908950|Q7908950]]
+| desc = waterfall in Karnataka, India
+| place = Belagavi district
+| coordinates = {{Inline coordinates|15.623889|74.331944|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q4790790|Q4790790]]
+| commonscat = Aripara Falls
+| desc = tourist spot in Kozhikode district, Kerala
+| coordinates = {{Inline coordinates|11.4381|76.0464|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q4917550|Q4917550]]
+| desc = waterfall in Meghalaya, India
+| place = [[Shillong]]
+| coordinates = {{Inline coordinates|25.584|91.864|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q6347887|Q6347887]]
+| commonscat = Kailasakona Falls
+| desc = waterfall in India
+| coordinates = {{Inline coordinates|13.388533|79.633091|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37855|Q37855]]
+| desc = waterfall
+| place = Giridih district
+| coordinates = {{Inline coordinates|24.096389|86.370556|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3595681|Q3595681]]
+| image = [[File:Meenmutty Falls Wayanad.JPG|center|128px]]
+| commonscat = Meenmutty Falls, Wayanad
+| desc = waterfall in Banasura Hills, Padinjarathara, Wayanad district, Kerala, India
+| place = Vythiri
+| coordinates = {{Inline coordinates|11.728|75.886|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37749|Q37749]]
+| image = [[File:Monkey Falls, Coimbatore.JPG|center|128px]]
+| commonscat = Monkey Falls
+| desc = waterfall in India
+| coordinates = {{Inline coordinates|10.457806|76.968889|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7876452|Q7876452]]
+| image = [[File:Tada Falls near SriCity.jpg|center|128px]]
+| commonscat = Ubbalamadugu Falls
+| desc = waterfall in Andhra Pradesh, India
+| coordinates = {{Inline coordinates|13.609722|79.842778|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q6943914|Q6943914]]
+| image = [[File:Muthyalamaduvu2.jpg|center|128px]]
+| commonscat = Muthyalamaduvu
+| desc = tourist spot in Karnataka
+| place = [[ಕರ್ನಾಟಕ|Karnataka]]
+| coordinates = {{Inline coordinates|12.688097|77.664486|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37763|Q37763]]
+| image = [[File:Siruvani Falls above bathing area.jpg|center|128px]]
+| commonscat = Siruvani Falls
+| desc = waterfall
+| place = Coimbatore district
+| coordinates = {{Inline coordinates|10.938011|76.687178|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7377653|Q7377653]]
+| desc = waterfall on Markandeya river in Belgaum district, Gokak Taluk, Karnataka, India
+| coordinates = {{Inline coordinates|16.123419|74.745656|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37627|Q37627]]
+| desc = waterfall
+| place = Panna district
+| coordinates = {{Inline coordinates|24.71398|80.094999|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q6343169|Q6343169]]
+| desc = waterfall in Meghalaya, India
+| coordinates = {{Inline coordinates|25.276|91.686|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q38335|Q38335]]
+| image = [[File:Cheeyappara Waterfalls Adimaly kerala.jpg|center|128px]]
+| commonscat = Cheeyappara Waterfalls
+| desc = waterfall in india
+| place = [[:Category:Mannamkandam|Mannamkandam]]
+| coordinates = {{Inline coordinates|10.054028|76.829667|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q38093|Q38093]]
+| image = [[File:Viewing Barkana Falls (16168205456).jpg|center|128px]]
+| commonscat = Barkana Falls
+| desc = waterfall
+| place = [[:Category:Agumbe|Agumbe]]
+}}
+{{WLE India list row
+| item = [[:d:Q5312103|Q5312103]]
+| image = [[File:Raniduduma Koraput.jpg|center|128px]]
+| commonscat = Duduma Waterfalls
+| desc = waterfall in India
+| place = Koraput district
+| coordinates = {{Inline coordinates|18.518522|82.453564|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37461|Q37461]]
+| image = [[File:Badaghagara Kendujhar.jpg|center|128px]]
+| desc = waterfall
+| place = Kendujhar district
+| coordinates = {{Inline coordinates|21.608739|85.55574|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37301|Q37301]]
+| image = [[File:Kiliyur waterfalls near Yercaud.jpg|center|128px]]
+| commonscat = Kiliyur Falls
+| desc = waterfall
+| place = [[:Category:Yercaud|Yercaud]]
+| coordinates = {{Inline coordinates|11.766667|78.233333|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37933|Q37933]]
+| image = [[File:Raneh Falls.jpg|center|128px]]
+| commonscat = Raneh Falls
+| desc = waterfall
+| place = Chhatarpur district
+| coordinates = {{Inline coordinates|24.884|80.044|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7499397|Q7499397]]
+| desc = waterfall in India
+| coordinates = {{Inline coordinates|14.797218|74.756987|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7917625|Q7917625]]
+| commonscat = Vazhvanthol Falls
+| desc = waterfall in Thiruvananthapuram district, Kerala, India
+| place = Thiruvananthapuram district
+| coordinates = {{Inline coordinates|8.674639|77.163306|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37423|Q37423]]
+| image = [[File:Lodh Fall with EDC Members of Lodh Village.jpg|center|128px]]
+| commonscat = Lodh Falls
+| desc = waterfall
+| place = Latehar district
+| coordinates = {{Inline coordinates|23.480556|84.019444|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q38316|Q38316]]
+| image = [[File:Waterfall Kakolat.jpg|center|128px]]
+| commonscat = Kakolat Falls
+| desc = waterfall
+| coordinates = {{Inline coordinates|24.699722|85.628333|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q6426289|Q6426289]]
+| image = [[File:Koilighugar waterfall.jpg|center|128px]]
+| desc = waterfall in Odisha, India
+| place = Jharsuguda district
+}}
+{{WLE India list row
+| item = [[:d:Q38198|Q38198]]
+| image = [[File:Pykara Temple.jpg|center|128px]]
+| commonscat = Pykara
+| desc = village and river in Tamil Nadu, India
+| place = [[தமிழ்நாடு|Tamil Nadu]]
+| coordinates = {{Inline coordinates|11.454722|76.597222|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37433|Q37433]]
+| desc = waterfall in India
+| place = Ramgarh district
+| coordinates = {{Inline coordinates|23.632|85.711|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q672241|Q672241]]
+| image = [[File:Jog Falls at Shimoga.jpg|center|128px]]
+| commonscat = Jog Falls
+| desc = second largest plunge falls located in Karnataka
+| place = [[ಕರ್ನಾಟಕ|Karnataka]]
+| coordinates = {{Inline coordinates|14.231767|74.816386|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q38094|Q38094]]
+| image = [[File:Jonha falls.jpg|center|128px]]
+| commonscat = Jonha Falls
+| desc = waterfall located in Ranchi district, India
+| place = Ranchi district
+| coordinates = {{Inline coordinates|23.341667|85.608333|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37521|Q37521]]
+| desc = waterfall
+| place = Narmadapuram district
+| coordinates = {{Inline coordinates|22.452|78.445|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q38373|Q38373]]
+| image = [[File:Cherrapunji waterfalls (India, 2013).jpg|center|128px]]
+| commonscat = Nohsngithiang Falls
+| desc = waterfall in Meghalaya, India
+| place = [[Meghalaya]]
+| coordinates = {{Inline coordinates|25.242778|91.740833|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37729|Q37729]]
+| image = [[File:Hogenakkal Falls Close.jpg|center|128px]]
+| commonscat = Hogenakkal Falls
+| desc = waterfall
+| place = Dharmapuri district
+| coordinates = {{Inline coordinates|12.1192|77.774|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3631176|Q3631176]]
+| image = [[File:Magod Falls Karnataka.JPG|center|128px]]
+| commonscat = Magod Falls
+| desc = group of waterfalls in Karnataka, India
+}}
+{{WLE India list row
+| item = [[:d:Q6400200|Q6400200]]
+| desc = waterfall in India
+| place = Kendujhar district
+}}
+{{WLE India list row
+| item = [[:d:Q38195|Q38195]]
+| image = [[File:Kutladampatti Waterfalls, Vadipatti Madurai.jpg|center|128px]]
+| commonscat = Kutladampatti Falls
+| desc = waterfall
+| place = Madurai district
+| coordinates = {{Inline coordinates|10.131|78.017|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3595210|Q3595210]]
+| image = [[File:Adhyan para water fall.jpg|center|128px]]
+| commonscat = Adyanpara Falls
+| desc = catching waterfall in Kerala, India
+| place = Malappuram district
+| coordinates = {{Inline coordinates|11.354808|76.203383|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37533|Q37533]]
+| desc = waterfall
+| coordinates = {{Inline coordinates|23.2833|84.2333|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q6276257|Q6276257]]
+| image = [[File:Joronda Falls.jpg|center|128px]]
+| commonscat = Joranda Falls
+| desc = waterfall in Odisha, India
+| place = Mayurbhanj district
+| coordinates = {{Inline coordinates|21.937222|86.404167|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37304|Q37304]]
+| image = [[File:Hebbe Falls.JPG|center|128px]]
+| commonscat = Hebbe Falls
+| desc = waterfall
+| place = [[Kemmangundi]]
+| coordinates = {{Inline coordinates|13.541389|75.725|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7426161|Q7426161]]
+| image = [[File:Sathodi Falls.JPG|center|128px]]
+| commonscat = Sathodi Falls
+| desc = waterfalls near Sirsi, Karnataka
+| coordinates = {{Inline coordinates|14.948|74.586|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37973|Q37973]]
+| image = [[File:Kynrem Falls.jpg|center|128px]]
+| desc = waterfall
+| place = East Khasi Hills district
+| coordinates = {{Inline coordinates|25.227|91.716|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7917602|Q7917602]]
+| image = [[File:Vazhachal Falls.JPG|center|128px]]
+| commonscat = Vazhachal Falls
+| desc = waterfall in Kerala, India
+| place = Thrissur district
+| coordinates = {{Inline coordinates|10.301422|76.592764|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37303|Q37303]]
+| image = [[File:Unchallifalls.jpg|center|128px]]
+| commonscat = Unchalli Falls
+| desc = waterfall on the Aghanashini River in Karnataka, India
+| coordinates = {{Inline coordinates|14.409444|74.7475|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q1708121|Q1708121]]
+| image = [[File:Gokak Falls.jpg|center|128px]]
+| commonscat = Gokak Falls
+| desc = waterfall in Karnataka, India
+| place = Konnur
+| coordinates = {{Inline coordinates|16.191667|74.7765|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q38017|Q38017]]
+| desc = waterfall
+| place = Khunti district
+| coordinates = {{Inline coordinates|22.955561|85.262869|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q38183|Q38183]]
+| image = [[File:Khandadhar Waterfall.jpg|center|128px]]
+| commonscat = Khandadhar Falls (Sundargarh)
+| desc = waterfall in India
+| coordinates = {{Inline coordinates|21.761294|85.117211|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7915467|Q7915467]]
+| desc = [[Waterfall|waterfall]] in [[India]]
+| coordinates = {{Inline coordinates|15.620278|74.332778|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q38752|Q38752]]
+| desc = waterfall in Maharashtra, India
+| place = Pune district
+| coordinates = {{Inline coordinates|18.7625|73.381389|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q4854332|Q4854332]]
+| desc = waterfall in Karnataka, India
+}}
+{{WLE India list row
+| item = [[:d:Q6744050|Q6744050]]
+| image = [[File:Mallalli Falls.jpg|center|128px]]
+| commonscat = Mallalli Falls
+| desc = water fall in Karnataka, India
+| place = Kodagu district
+| coordinates = {{Inline coordinates|12.6|75.87|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37563|Q37563]]
+| image = [[File:Athirapally Water falls.jpg|center|128px]]
+| commonscat = Athirappilly Falls
+| desc = waterfall in Athirappilly, Thrissur, Kerala, India
+| place = [[:Category:Athirappilly|Athirappilly Grama Panchayat]]
+| coordinates = {{Inline coordinates|10.284722|76.568611|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q38091|Q38091]]
+| image = [[File:Irupu-falls.jpg|center|128px]]
+| commonscat = Irupu Falls
+| desc = waterfall in Kodagu District of Karnataka, India
+| place = Kodagu district
+| coordinates = {{Inline coordinates|11.967283|75.983767|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7796893|Q7796893]]
+| image = [[File:Thoseghar Waterfalls - Satara, Pune.jpg|center|128px]]
+| commonscat = Thoseghar Falls
+| desc = waterfall in Maharashtra, India
+| coordinates = {{Inline coordinates|17.5966|73.8458|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q38191|Q38191]]
+| image = [[File:Suruli Falls.jpg|center|128px]]
+| commonscat = Suruli Falls
+| desc = waterfall
+| place = Theni district
+| coordinates = {{Inline coordinates|9.664444|77.303333|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q6347667|Q6347667]]
+| desc = Waterfall in Andhra Pradesh, India
+| coordinates = {{Inline coordinates|13.07092|78.562177|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7909263|Q7909263]]
+| image = [[File:Valarakuthth Waterfalls - വാളറകുത്ത് വെള്ളച്ചാട്ടം 02.JPG|center|128px]]
+| desc = waterfall near Munnar
+| place = [[Idukki|Idukki district]]
+| coordinates = {{Inline coordinates|10.31|76.4958|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q4122030|Q4122030]]
+| image = [[File:Kempty Waterfalls.jpg|center|128px]]
+| commonscat = Kempty Falls
+| desc = waterfall in Uttarakhand, India
+| place = Tehri Garhwal district
+| coordinates = {{Inline coordinates|30.487317|78.036206|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q38299|Q38299]]
+| image = [[File:സൂചിപ്പാറ വെള്ളച്ചാട്ടത്തിന്റെ ഒരു ദൃശ്യം.jpg|center|128px]]
+| commonscat = Soochipara Falls
+| desc = waterfall in India
+| place = Wayanad district
+| coordinates = {{Inline coordinates|11.511389|76.163611|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7530517|Q7530517]]
+| desc = [[Waterfall|waterfall]] in [[India]]
+}}
+{{WLE India list row
+| item = [[:d:Q38177|Q38177]]
+| image = [[File:Dhuandhar falls at Bhedaghat, Madhya Pradesh, India.jpg|center|128px]]
+| commonscat = Dhuandhar Falls
+| desc = Tourist site in India
+| place = Jabalpur district
+| coordinates = {{Inline coordinates|23.125|79.813|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7799498|Q7799498]]
+| desc = [[Waterfall|waterfall]] in [[India]]
+}}
+{{WLE India list row
+| item = [[:d:Q7908947|Q7908947]]
+| desc = [[Waterfall|waterfall]] in [[India]]
+}}
+{{WLE India list row
+| item = [[:d:Q3696258|Q3696258]]
+| desc = waterfall in Karnataka, India
+| coordinates = {{Inline coordinates|13.55|75.75|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7917027|Q7917027]]
+| image = [[File:Vasudhara Falls.JPG|center|128px]]
+| commonscat = Vasudhara Falls
+| desc = Waterfall in Uttarakhand, India
+| place = [[Uttarakhand]]
+| coordinates = {{Inline coordinates|30.788556|79.452611|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7144690|Q7144690]]
+| image = [[File:Aruvickachal.jpg|center|128px]]
+| commonscat = Pathampuzha
+| desc = village in Kottayam District, Kerala, India
+| place = Kottayam district
+| coordinates = {{Inline coordinates|9.7551|76.64035|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7130533|Q7130533]]
+| image = [[File:Pandavkada.jpg|center|128px]]
+| desc = waterfall in Maharashtra, India
+| place = Kharghar
+| coordinates = {{Inline coordinates|19.056681|73.063031|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37339|Q37339]]
+| desc = waterfall
+| place = Thadiyoor
+| coordinates = {{Inline coordinates|9.37139|76.7109|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q38386|Q38386]]
+| image = [[File:Vantawng waterfall.jpg|center|128px]]
+| commonscat = Vantawng waterfall
+| desc = the highest waterfall in Mizoram state of India.
+| place = Serchhip district
+| coordinates = {{Inline coordinates|23.256919|92.762461|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7825410|Q7825410]]
+| desc = town in Maharashtra, India
+| place = Nandurbar
+| coordinates = {{Inline coordinates|21.88|74.46|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37504|Q37504]]
+| image = [[File:KarKatWaterfalls.jpg|center|128px]]
+| desc = waterfall
+| place = Kaimur district
+| coordinates = {{Inline coordinates|24.929673|83.362587|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q38816|Q38816]]
+| image = [[File:Kunchikal falls.png|center|128px]]
+| desc = waterfall in Karnataka, India
+| place = [[ಕರ್ನಾಟಕ|Karnataka]]
+| coordinates = {{Inline coordinates|13.6947|75.018131|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q38029|Q38029]]
+| image = [[File:Langshiang Falls Located in Sangriang, Nongstoin.jpg|center|128px]]
+| desc = waterfall
+| place = West Khasi Hills district
+| coordinates = {{Inline coordinates|25.44521|91.22866|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q673060|Q673060]]
+| image = [[File:Abbey falls 2010.jpg|center|128px]]
+| commonscat = Abbey Falls
+| desc = waterfall in Kodagu District of the Indian state of Karnataka
+| coordinates = {{Inline coordinates|12.4581|75.7166|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7162316|Q7162316]]
+| image = [[File:Penchalakona1.JPG|center|128px]]
+| commonscat = Penchalakona
+| desc = village in Andhra Pradesh, India
+| place = [[ఆంధ్రప్రదేశ్|Andhra Pradesh]]
+| coordinates = {{Inline coordinates|14.338903|79.412614|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q6807645|Q6807645]]
+| commonscat = Meenmutty Falls, Thiruvananthapuram
+| desc = waterfall in Thiruvananthapuram district in the Indian state of Kerala
+}}
+{{WLE India list row
+| item = [[:d:Q3694612|Q3694612]]
+| image = [[File:Hundru.jpg|center|128px]]
+| commonscat = Hundru Falls
+| desc = waterfall on the Subarnarekha River in Jharkhand, India
+| place = Ranchi district
+| coordinates = {{Inline coordinates|23.45|85.65|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37918|Q37918]]
+| image = [[File:Dassam falls.jpg|center|128px]]
+| commonscat = Dassam Falls
+| desc = waterfall in Jharkhand, India
+| place = Ranchi district
+| coordinates = {{Inline coordinates|23.143358|85.466442|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q6375185|Q6375185]]
+| image = [[File:Kataryfall,selas,coonoor,india.jpg|center|128px]]
+| commonscat = Katary Falls
+| desc = waterfall in Tamil Nadu, India
+| place = [[தமிழ்நாடு|Tamil Nadu]]
+| coordinates = {{Inline coordinates|11.338032|76.736777|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q6772065|Q6772065]]
+| image = [[File:Marmala Waterfalls.jpg|center|128px]]
+| commonscat = Marmala Waterfall
+| desc = waterfall in India
+| place = Kottayam district
+| coordinates = {{Inline coordinates|9.710833|76.849028|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q5052661|Q5052661]]
+| image = [[File:Catherine Falls view from Dolphin's Nose.jpg|center|128px]]
+| commonscat = Catherine Falls
+| desc = waterfall in Tamil Nadu, India
+| coordinates = {{Inline coordinates|11.384636|76.854764|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37742|Q37742]]
+| image = [[File:Bahuti waterfall Rewa.JPG|center|128px]]
+| commonscat = Bahuti Falls
+| desc = waterfall
+| place = Mauganj
+| coordinates = {{Inline coordinates|24.7609|81.8289|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q38372|Q38372]]
+| image = [[File:Chitrakot waterfalls.JPG|center|128px]]
+| commonscat = Chitrakote Falls
+| desc = waterfall on the Indravati River in Chhattisgarh, India
+| place = Jagdalpur
+| coordinates = {{Inline coordinates|19.206497|81.699978|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7038186|Q7038186]]
+| desc = waterfall in Gujarat, India
+| coordinates = {{Inline coordinates|21.666667|73.822222|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3696249|Q3696249]]
+| image = [[File:Chunchanakatte Falls.jpg|center|128px]]
+| commonscat = Chunchanakatte Falls
+| desc = waterfall in Karnataka, India
+| coordinates = {{Inline coordinates|12.506624|76.290672|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7070059|Q7070059]]
+| image = [[File:Bong bong falls.jpg|center|128px]]
+| commonscat = Nuranang Falls
+| desc = waterfall in Arunachal Pradesh, India
+| place = [[Arunachal Pradesh]]
+| coordinates = {{Inline coordinates|27.589444|91.984167|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37334|Q37334]]
+| image = [[File:Teerathgarh waterfall.jpg|center|128px]]
+| commonscat = Teerathgarh Falls
+| desc = waterfall in Chhattisgarh, India
+| place = Chhattisgarh
+| coordinates = {{Inline coordinates|18.914167|81.865278|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q38046|Q38046]]
+| image = [[File:Pandav Falls.jpg|center|128px]]
+| commonscat = Pandav Falls
+| desc = waterfall in Madhya Pradesh, India
+| place = Madhya Pradesh
+| coordinates = {{Inline coordinates|24.73006|80.06714|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q38303|Q38303]]
+| image = [[File:Kuntala-waterfalls1.jpg|center|128px]]
+| commonscat = Kuntala Waterfall
+| desc = waterfall
+| place = Kuntala
+| coordinates = {{Inline coordinates|19.133333|78.066666|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q6744121|Q6744121]]
+| image = [[File:Mallelatheertham.JPG|center|128px]]
+| commonscat = Mallela Theertham
+| desc = waterfall in Nagarkurnool district, Telangana
+| coordinates = {{Inline coordinates|16.2661|78.8564|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37415|Q37415]]
+| image = [[File:Mekedat.jpg|center|128px]]
+| commonscat = Mekedatu
+| desc = waterfall in India
+| place = [[Bengaluru - ಬೆಂಗಳೂರು|Bengaluru]]
+| coordinates = {{Inline coordinates|12.25818|77.44866|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7206326|Q7206326]]
+| desc = waterfall in Adilabad district, Telangana
+| coordinates = {{Inline coordinates|19.343|78.386944|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q38048|Q38048]]
+| image = [[File:Chachai Waterfall Viewpoint.jpg|center|128px]]
+| commonscat = Chachai Waterfall
+| desc = waterfall in Madhya Pradesh, India
+| place = Rewa District
+| coordinates = {{Inline coordinates|24.791861|81.302761|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3461655|Q3461655]]
+| image = [[File:Perunthenaruvi01.jpg|center|128px]]
+| commonscat = Perunthenaruvi Falls
+| desc = waterfall in Kerala, India
+| place = [[:Category:Vechoochira|Vechoochira]]
+| coordinates = {{Inline coordinates|9.413142|76.876306|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q38188|Q38188]]
+| image = [[File:Thusharagiri waterfall.jpg|center|128px]]
+| commonscat = Thusharagiri Falls
+| desc = waterfall
+| place = Kozhikode district
+| coordinates = {{Inline coordinates|11.47289|76.05417|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7796940|Q7796940]]
+| commonscat = Thottikallu
+| desc = Village in Karnataka, India
+| coordinates = {{Inline coordinates|12.806|77.538|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q6430437|Q6430437]]
+| image = [[File:Hirni Falls.JPG|center|128px]]
+| desc = waterfall in India
+| place = West Singhbhum district
+| coordinates = {{Inline coordinates|22.8667|85.3333|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q6727336|Q6727336]]
+| desc = waterfall in Maharashtra, India
+| place = [[महाराष्ट्र|Maharashtra]]
+| coordinates = {{Inline coordinates|18.1975|73.5744|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q38097|Q38097]]
+| image = [[File:Kolli Malai Aagaya Gangai Falls.jpg|center|128px]]
+| commonscat = Agaya Gangai
+| desc = waterfall in India
+| place = [[தமிழ்நாடு|Tamil Nadu]]
+| coordinates = {{Inline coordinates|11.266944|78.393889|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37265|Q37265]]
+| image = [[File:Keoti Falls Full Rewa MP Jan24 A7C 08833.jpg|center|128px]]
+| commonscat = Keoti Falls
+| desc = Waterfall in central India
+| place = Rewa District
+| coordinates = {{Inline coordinates|24.816|81.453|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q38098|Q38098]]
+| desc = waterfall
+| place = [[தமிழ்நாடு|Tamil Nadu]]
+| coordinates = {{Inline coordinates|10.18|77.530556|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37386|Q37386]]
+| image = [[File:Keeriparai - Vattaparai falls.JPG|center|128px]]
+| desc = waterfall
+| coordinates = {{Inline coordinates|8.265317|77.451033|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q38756|Q38756]]
+| image = [[File:Purva Falls formed by Tons River.jpg|center|128px]]
+| commonscat = Purwa Falls
+| desc = waterfall in Rewa district in the Indian state of Madhya Pradesh
+| place = Rewa District
+| coordinates = {{Inline coordinates|24.783|81.265|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q4746906|Q4746906]]
+| desc = waterfall in India
+| coordinates = {{Inline coordinates|27.63381|88.70406|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q37364|Q37364]]
+| desc = waterfall
+}}
+{{WLE India list row
+| item = [[:d:Q5086630|Q5086630]]
+| image = [[File:The Milky Charpa Falls, Chalakudy.jpg|center|128px]]
+| commonscat = Charpa Falls
+| desc = waterfall in Kerala, India
+| place = Thrissur district
+| coordinates = {{Inline coordinates|10.30455|76.57981|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q6479721|Q6479721]]
+| image = [[File:Lukkam waterfalls, Munnar, Kerala.jpg|center|128px]]
+| commonscat = Lakkom Falls
+| desc = waterfall in Kerala, India
+| place = [[:Category:Kannan Devan Hills|Kannan Devan Hills]]
+| coordinates = {{Inline coordinates|10.188889|77.111111|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26811170|Q26811170]]
+| desc = waterfall in India
+| place = Jammu and Kashmir
+| coordinates = {{Inline coordinates|33.606667|74.425|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26820397|Q26820397]]
+| desc = [[Waterfall|waterfall]] in [[Odisha]], [[India]]
+| place = [[Odisha]]
+| coordinates = {{Inline coordinates|18.685|81.962222|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q24894333|Q24894333]]
+| desc = [[Waterfall|waterfall]] in [[India]]
+| coordinates = {{Inline coordinates|19.781505|83.111063|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26816089|Q26816089]]
+| desc = waterfall in India
+| place = Madhya Pradesh
+| coordinates = {{Inline coordinates|22.700833|81.705556|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26809450|Q26809450]]
+| desc = [[Waterfall|waterfall]] in [[Andhra Pradesh]], [[India]]
+| place = [[ఆంధ్రప్రదేశ్|Andhra Pradesh]]
+| coordinates = {{Inline coordinates|19.284722|78.5025|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26808050|Q26808050]]
+| desc = waterfall in India
+| place = [[उत्तर प्रदेश|Uttar Pradesh]]
+| coordinates = {{Inline coordinates|24.95|83.171667|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26817592|Q26817592]]
+| desc = [[Waterfall|waterfall]] in [[Chhattisgarh]], [[India]]
+| place = Chhattisgarh
+| coordinates = {{Inline coordinates|20.461389|82.346667|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q25588268|Q25588268]]
+| desc = waterfall in Kerala, India
+| place = Palakkad
+}}
+{{WLE India list row
+| item = [[:d:Q25588406|Q25588406]]
+| desc = waterfall in kerala
+| place = Malappuram district
+}}
+{{WLE India list row
+| item = [[:d:Q26809388|Q26809388]]
+| desc = [[Waterfall|waterfall]] in [[Madhya Pradesh]], [[India]]
+| place = Madhya Pradesh
+| coordinates = {{Inline coordinates|24.655833|80.049722|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26798828|Q26798828]]
+| desc = [[Waterfall|waterfall]] in [[Madhya Pradesh]], [[India]]
+| place = Madhya Pradesh
+| coordinates = {{Inline coordinates|22.585|78.397778|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q24951051|Q24951051]]
+| desc = waterfall in Assam, India
+| coordinates = {{Inline coordinates|26.177214|92.937918|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q24913607|Q24913607]]
+| image = [[File:Shastrakund waterfall front view.jpg|center|128px]]
+| commonscat = Sahasrakund Waterfall
+| desc = River waterfall in Western India
+| place = [[महाराष्ट्र|Maharashtra]]
+| coordinates = {{Inline coordinates|19.2708|78.002|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26810121|Q26810121]]
+| desc = waterfall in India
+| place = [[उत्तर प्रदेश|Uttar Pradesh]]
+| coordinates = {{Inline coordinates|24.962778|82.822222|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26817600|Q26817600]]
+| desc = [[Waterfall|waterfall]] in [[Odisha]], [[India]]
+| place = [[Odisha]]
+| coordinates = {{Inline coordinates|20.615|82.47|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26820979|Q26820979]]
+| desc = waterfall in India
+| place = [[ఆంధ్రప్రదేశ్|Andhra Pradesh]]
+| coordinates = {{Inline coordinates|17.8425|81.665|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26813798|Q26813798]]
+| desc = waterfall in India
+| place = Madhya Pradesh
+| coordinates = {{Inline coordinates|22.394444|80.641389|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26817900|Q26817900]]
+| desc = waterfall in India
+| place = [[हिमाचल प्रदेश|Himachal Pradesh]]
+| coordinates = {{Inline coordinates|32.087222|76.971111|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26816565|Q26816565]]
+| desc = [[Waterfall|waterfall]] in [[Himachal Pradesh]], [[India]]
+| place = [[हिमाचल प्रदेश|Himachal Pradesh]]
+| coordinates = {{Inline coordinates|32.825278|76.301667|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q23038925|Q23038925]]
+| image = [[File:Ban Jhakri Falls - Gangtok.jpg|center|128px]]
+| commonscat = Banjhakri Falls
+| desc = recreation centre and tourist attraction near Gangtok, Sikkim, India
+| place = [[Gangtok]]
+| coordinates = {{Inline coordinates|27.350833|88.603611|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q24188432|Q24188432]]
+| desc = [[Waterfall|waterfall]] in [[India]]
+}}
+{{WLE India list row
+| item = [[:d:Q22976458|Q22976458]]
+| image = [[File:Phurlijharan.JPG|center|128px]]
+| commonscat = Phurlijharan
+| desc = Horsetail Waterfall in Kalahandi district,Odisha
+| place = [[:Category:Bhawanipatna|Bhawanipatna]]
+| coordinates = {{Inline coordinates|19.781505|83.111063|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26814359|Q26814359]]
+| desc = [[Waterfall|waterfall]] in [[Maharashtra]], [[India]]
+| place = [[महाराष्ट्र|Maharashtra]]
+| coordinates = {{Inline coordinates|20.305556|74.967778|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26814960|Q26814960]]
+| desc = waterfall in India
+| place = [[हिमाचल प्रदेश|Himachal Pradesh]]
+| coordinates = {{Inline coordinates|33.150278|76.343889|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26788791|Q26788791]]
+| desc = [[Waterfall|waterfall]] in [[Tamil Nadu]], [[India]]
+| place = [[தமிழ்நாடு|Tamil Nadu]]
+| coordinates = {{Inline coordinates|12.11796|77.77584|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26818161|Q26818161]]
+| desc = waterfall in India
+| place = [[ఆంధ్రప్రదేశ్|Andhra Pradesh]]
+| coordinates = {{Inline coordinates|17.703333|81.878611|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26809133|Q26809133]]
+| desc = [[Waterfall|waterfall]] in [[Jharkhand]], [[India]]
+| place = Jharkhand
+| coordinates = {{Inline coordinates|24.085278|83.425556|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26819485|Q26819485]]
+| desc = waterfall in India
+| place = [[ఆంధ్రప్రదేశ్|Andhra Pradesh]]
+| coordinates = {{Inline coordinates|17.426111|82.291111|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26817594|Q26817594]]
+| desc = waterfall in India
+| place = Chhattisgarh
+| coordinates = {{Inline coordinates|20.444444|82.409444|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q24929460|Q24929460]]
+| desc = [[Waterfall|waterfall]] in [[Karnataka]], [[India]]
+| place = [[ಕರ್ನಾಟಕ|Karnataka]]
+}}
+{{WLE India list row
+| item = [[:d:Q24929785|Q24929785]]
+| desc = waterfall in Karnataka, India
+| place = [[ಕರ್ನಾಟಕ|Karnataka]]
+}}
+{{WLE India list row
+| item = [[:d:Q26814961|Q26814961]]
+| desc = waterfall in India
+| place = Jammu and Kashmir
+| coordinates = {{Inline coordinates|33.149722|76.328611|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q24951989|Q24951989]]
+| desc = [[Waterfall|waterfall]] in [[Karnataka]], [[India]]
+| place = [[ಕರ್ನಾಟಕ|Karnataka]]
+}}
+{{WLE India list row
+| item = [[:d:Q26813824|Q26813824]]
+| desc = waterfall in India
+| place = Madhya Pradesh
+| coordinates = {{Inline coordinates|22.088333|80.261111|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26814301|Q26814301]]
+| desc = waterfall in India
+| place = Chhattisgarh
+| coordinates = {{Inline coordinates|22.739444|82.775556|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26817588|Q26817588]]
+| desc = [[Waterfall|waterfall]] in [[Odisha]], [[India]]
+| place = [[Odisha]]
+| coordinates = {{Inline coordinates|20.356944|82.452778|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26789875|Q26789875]]
+| desc = [[Waterfall|waterfall]] in [[Odisha]], [[India]]
+| place = [[Odisha]]
+| coordinates = {{Inline coordinates|18.519444|82.454167|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26804897|Q26804897]]
+| desc = waterfall in India
+| place = Madhya Pradesh
+| coordinates = {{Inline coordinates|23.125278|79.813333|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26817590|Q26817590]]
+| desc = [[Waterfall|waterfall]] in [[Odisha]], [[India]]
+| place = [[Odisha]]
+| coordinates = {{Inline coordinates|20.42|82.464167|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26807875|Q26807875]]
+| desc = waterfall in India
+| place = [[उत्तर प्रदेश|Uttar Pradesh]]
+| coordinates = {{Inline coordinates|24.865556|83.353056|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26817129|Q26817129]]
+| desc = waterfall in India
+| place = Chhattisgarh
+| coordinates = {{Inline coordinates|22.652778|81.790833|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26788315|Q26788315]]
+| desc = waterfall in India
+| place = [[Odisha]]
+| coordinates = {{Inline coordinates|21.76107|85.11717|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26817604|Q26817604]]
+| desc = [[Waterfall|waterfall]] in [[Odisha]], [[India]]
+| place = [[Odisha]]
+| coordinates = {{Inline coordinates|20.666944|82.439444|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26817591|Q26817591]]
+| desc = [[Waterfall|waterfall]] in [[Chhattisgarh]], [[India]]
+| place = Chhattisgarh
+| coordinates = {{Inline coordinates|20.477222|82.367778|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26817580|Q26817580]]
+| desc = [[Waterfall|waterfall]] in [[Chhattisgarh]], [[India]]
+| place = Chhattisgarh
+| coordinates = {{Inline coordinates|20.181667|82.338611|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26817603|Q26817603]]
+| desc = [[Waterfall|waterfall]] in [[Odisha]], [[India]]
+| place = [[Odisha]]
+| coordinates = {{Inline coordinates|20.645278|82.461944|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26805442|Q26805442]]
+| desc = [[Waterfall|waterfall]] in [[Madhya Pradesh]], [[India]]
+| place = Madhya Pradesh
+| coordinates = {{Inline coordinates|24.955556|77.238889|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26805437|Q26805437]]
+| desc = [[Waterfall|waterfall]] in [[Madhya Pradesh]], [[India]]
+| place = Madhya Pradesh
+| coordinates = {{Inline coordinates|25.981944|77.580556|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26818434|Q26818434]]
+| desc = [[Waterfall|waterfall]] in [[Madhya Pradesh]], [[India]]
+| place = Madhya Pradesh
+| coordinates = {{Inline coordinates|24.026667|79.827222|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26809379|Q26809379]]
+| desc = [[Waterfall|waterfall]] in [[Madhya Pradesh]], [[India]]
+| place = Madhya Pradesh
+| coordinates = {{Inline coordinates|24.783889|81.971111|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26813431|Q26813431]]
+| desc = waterfall in India
+| place = Jammu and Kashmir
+| coordinates = {{Inline coordinates|33.239444|75.866111|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26816268|Q26816268]]
+| desc = [[Waterfall|waterfall]] in [[Chhattisgarh]], [[India]]
+| place = Chhattisgarh
+| coordinates = {{Inline coordinates|22.450278|81.197778|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26809797|Q26809797]]
+| desc = waterfall in India
+| place = [[उत्तर प्रदेश|Uttar Pradesh]]
+| coordinates = {{Inline coordinates|25.0575|82.515278|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26813815|Q26813815]]
+| desc = waterfall in India
+| place = Madhya Pradesh
+| coordinates = {{Inline coordinates|22.898889|80.656944|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26816274|Q26816274]]
+| desc = [[Waterfall|waterfall]] in [[Chhattisgarh]], [[India]]
+| place = Chhattisgarh
+| coordinates = {{Inline coordinates|22.454444|81.181111|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26817589|Q26817589]]
+| desc = waterfall in India
+| place = [[Odisha]]
+| coordinates = {{Inline coordinates|20.382222|82.459167|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26818781|Q26818781]]
+| desc = waterfall in India
+| place = [[Odisha]]
+| coordinates = {{Inline coordinates|21.581944|83.572222|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26807876|Q26807876]]
+| desc = waterfall in India
+| place = [[उत्तर प्रदेश|Uttar Pradesh]]
+| coordinates = {{Inline coordinates|24.872778|83.324444|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26818771|Q26818771]]
+| desc = [[Waterfall|waterfall]] in [[Odisha]], [[India]]
+| place = [[Odisha]]
+| coordinates = {{Inline coordinates|21.558889|83.703056|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26818780|Q26818780]]
+| desc = [[Waterfall|waterfall]] in [[Odisha]], [[India]]
+| place = [[Odisha]]
+| coordinates = {{Inline coordinates|21.5375|83.548889|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26806762|Q26806762]]
+| desc = waterfall in India
+| place = Madhya Pradesh
+| coordinates = {{Inline coordinates|22.3025|76.75|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26805371|Q26805371]]
+| desc = waterfall in India
+| place = Madhya Pradesh
+| coordinates = {{Inline coordinates|24.983611|77.226389|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26798789|Q26798789]]
+| desc = [[Waterfall|waterfall]] in [[Madhya Pradesh]], [[India]]
+| place = Madhya Pradesh
+| coordinates = {{Inline coordinates|22.730833|78.966111|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26805436|Q26805436]]
+| desc = [[Waterfall|waterfall]] in [[Madhya Pradesh]], [[India]]
+| place = Madhya Pradesh
+| coordinates = {{Inline coordinates|25.988056|77.577222|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26805370|Q26805370]]
+| desc = waterfall in India
+| place = Madhya Pradesh
+| coordinates = {{Inline coordinates|24.960833|77.237222|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26814333|Q26814333]]
+| desc = [[Waterfall|waterfall]] in [[Chhattisgarh]], [[India]]
+| place = Chhattisgarh
+| coordinates = {{Inline coordinates|22.993333|82.696667|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q25576360|Q25576360]]
+| commonscat = Gundala Waterfall
+| desc = [[Waterfall|waterfall]] in [[India]]
+}}
+{{WLE India list row
+| item = [[:d:Q26819979|Q26819979]]
+| desc = [[Waterfall|waterfall]] in [[Odisha]], [[India]]
+| place = [[Odisha]]
+| coordinates = {{Inline coordinates|19.489167|83.448889|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26798804|Q26798804]]
+| desc = waterfall in India
+| place = Madhya Pradesh
+| coordinates = {{Inline coordinates|22.038056|78.611667|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26813991|Q26813991]]
+| desc = waterfall in India
+| place = Madhya Pradesh
+| coordinates = {{Inline coordinates|22.502778|75.795|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26816227|Q26816227]]
+| desc = [[Waterfall|waterfall]] in [[Chhattisgarh]], [[India]]
+| place = Chhattisgarh
+| coordinates = {{Inline coordinates|22.198889|81.094722|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q24929946|Q24929946]]
+| desc = water fall on the Belan river in Uttar Pradesh, India
+| coordinates = {{Inline coordinates|24.715556|82.696389|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26817574|Q26817574]]
+| desc = waterfall in India
+| place = Chhattisgarh
+| coordinates = {{Inline coordinates|20.012222|82.250278|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q25586992|Q25586992]]
+| commonscat = Dugarwadi Falls
+| desc = waterfall
+| place = Nashik district
+| coordinates = {{Inline coordinates|19.9406|73.4684|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26802724|Q26802724]]
+| desc = [[Waterfall|waterfall]] in [[Chhattisgarh]], [[India]]
+| place = Chhattisgarh
+| coordinates = {{Inline coordinates|19.061667|80.316667|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26797715|Q26797715]]
+| desc = [[Waterfall|waterfall]] in [[Kandhamal district]], [[India]]
+| place = Kandhamal district
+| coordinates = {{Inline coordinates|20.54553|84.19011|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q24938562|Q24938562]]
+| image = [[File:Papanasam Waterfall.jpg|center|128px]]
+| commonscat = Agasthiyar Falls
+| desc = waterfall on the Tamiraparani River in Tamil Nadu, India
+| place = Papanasam
+| coordinates = {{Inline coordinates|8.704167|77.365278|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26808051|Q26808051]]
+| desc = waterfall in India
+| place = [[उत्तर प्रदेश|Uttar Pradesh]]
+| coordinates = {{Inline coordinates|24.946944|83.168611|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26815127|Q26815127]]
+| desc = waterfall in India
+| place = Chhattisgarh
+| coordinates = {{Inline coordinates|21.407222|82.310833|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26813988|Q26813988]]
+| desc = [[Waterfall|waterfall]] in [[Madhya Pradesh]], [[India]]
+| place = Madhya Pradesh
+| coordinates = {{Inline coordinates|22.46071|75.78802|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q26811060|Q26811060]]
+| desc = waterfall in India
+| place = Jammu and Kashmir
+| coordinates = {{Inline coordinates|33.477222|74.681667|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q24949603|Q24949603]]
+| desc = [[Waterfall|waterfall]] in [[India]]
+| coordinates = {{Inline coordinates|13.025|78.645|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q24949610|Q24949610]]
+| desc = [[Waterfall|waterfall]] in [[India]]
+| coordinates = {{Inline coordinates|13.025|78.645|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q24906239|Q24906239]]
+| image = [[File:Brahaspati kund waterfall panna mp.jpg|center|128px]]
+| commonscat = Brihaspati Kund Waterfall
+| desc = crater in India
+| coordinates = {{Inline coordinates|24.844|80.486|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q65083400|Q65083400]]
+| image = [[File:Wah Kaba falls 01.jpg|center|128px]]
+| commonscat = Wah Kaba Falls
+| desc = waterfall in Meghalaya, India
+| place = [[Meghalaya]]
+| coordinates = {{Inline coordinates|25.31145|91.732861|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q115111172|Q115111172]]
+| image = [[File:Keralamkund falls 05.jpg|center|128px]]
+| commonscat = Keralamkundu Falls
+| desc = waterfall in Kerala, India
+| place = Malappuram district
+| coordinates = {{Inline coordinates|11.13234|76.38656|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q15645530|Q15645530]]
+| desc = [[Waterfall|waterfall]] in [[India]]
+| coordinates = {{Inline coordinates|25.536111|91.8225|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q12451357|Q12451357]]
+| desc = waterfall in Maharashtra, India
+| coordinates = {{Inline coordinates|17.922745|73.693054|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q48732850|Q48732850]]
+| desc = natural waterfalls in Chhattisgarh, India
+| place = Jagdalpur
+| coordinates = {{Inline coordinates|19.172779|81.629046|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q28172112|Q28172112]]
+| desc = waterfall in India
+| coordinates = {{Inline coordinates|8.930824|77.235657|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q65082489|Q65082489]]
+| desc = waterfall in Karnataka, India
+}}
+{{WLE India list row
+| item = [[:d:Q27342341|Q27342341]]
+| image = [[File:Waterfall ,Kumily,Kerala 11-9-2024.jpg|center|128px]]
+| commonscat = Valanjanganam Falls
+| desc = waterfall in India
+| place = [[Idukki|Idukki district]]
+| coordinates = {{Inline coordinates|9.562778|76.9775|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q85758968|Q85758968]]
+| image = [[File:Elephant Falls Meghalaya.jpg|center|128px]]
+| commonscat = Elephant Falls, Shillong
+| desc = waterfall in Shillong, Meghalaya, India
+| coordinates = {{Inline coordinates|25.5361|91.8225|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q19896206|Q19896206]]
+| desc = Waterfall in Telangana, India
+| place = [[తెలంగాణ|Telangana]]
+}}
+{{WLE India list row
+| item = [[:d:Q31857949|Q31857949]]
+| desc = waterfall in India
+| place = [[ಕರ್ನಾಟಕ|Karnataka]]
+| coordinates = {{Inline coordinates|13.487222|74.93|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q27929599|Q27929599]]
+| desc = waterfall
+| place = Kollam district
+| coordinates = {{Inline coordinates|9.067222|77.181389|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q12434605|Q12434605]]
+| commonscat = Dhua Kund
+| desc = waterfall
+| coordinates = {{Inline coordinates|24.891653|84.044433|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q115575096|Q115575096]]
+| desc = tourist destination near Sirsi, Karnataka
+| coordinates = {{Inline coordinates|14.504442|74.624403|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q43278325|Q43278325]]
+| image = [[File:Tuirihiau waterfall 01.jpg|center|128px]]
+| commonscat = Tuirihiau waterfall
+| desc = waterfall in Mizoram
+| place = Mizoram
+| coordinates = {{Inline coordinates|23.237178|92.748022|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q19457928|Q19457928]]
+| image = [[File:Dabbe Falls SAGARA.jpg|center|128px]]
+| desc = tourism in sagar Karnataka, India
+| place = Shimoga district
+| coordinates = {{Inline coordinates|14.1667|75.0333|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q16135024|Q16135024]]
+| image = [[File:Kanthanpara Waterfalls, Wayanad.jpg|center|128px]]
+| commonscat = Kanthanpara Falls
+| desc = waterfalls in Kerala, India
+| place = Wayanad district
+| coordinates = {{Inline coordinates|11.522972|76.1535|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q19811892|Q19811892]]
+| desc = [[Waterfall|waterfall]] in [[India]]
+| coordinates = {{Inline coordinates|17.986416|73.590906|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q61367885|Q61367885]]
+| commonscat = Kozhippara Falls
+| desc = waterfalls in Kerala, India
+| coordinates = {{Inline coordinates|11.35344|76.10798|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q19882247|Q19882247]]
+| desc = waterfall in the state of Maharashtra, India
+| place = [[महाराष्ट्र|Maharashtra]]
+| coordinates = {{Inline coordinates|20.443|75.312|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q20719707|Q20719707]]
+| commonscat = Chelavara Falls
+| desc = waterfall near Cheyyandane, Kodagu district, Karnataka, India
+| place = Kodagu district
+| coordinates = {{Inline coordinates|12.206111|75.673611|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q115674710|Q115674710]]
+| desc = waterfall in Odisha, India
+| place = [[Odisha]]<br/>Mayurbhanj district
+}}
+{{WLE India list row
+| item = [[:d:Q16976126|Q16976126]]
+| desc = waterfall in India
+| place = [[ಕರ್ನಾಟಕ|Karnataka]]
+| coordinates = {{Inline coordinates|13.964167|74.681944|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q31859360|Q31859360]]
+| desc = waterfall in India
+| place = [[ಕರ್ನಾಟಕ|Karnataka]]
+| coordinates = {{Inline coordinates|15.658889|74.1075|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q20579708|Q20579708]]
+| image = [[File:Thoovanam Waterfalls.jpg|center|128px]]
+| commonscat = Thoovanam Falls
+| desc = waterfalls in Kerala, India
+| place = [[:Category:Marayoor|Marayur]]
+| coordinates = {{Inline coordinates|10.2871|77.188|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q13115106|Q13115106]]
+| image = [[File:Seethamma Kundu Waterfalls.jpg|center|128px]]
+| commonscat = Seethammakkundu waterfalls
+| desc = [[Waterfall|waterfall]] in [[Wayanad district]], [[India]]
+| place = Wayanad district
+}}
+{{WLE India list row
+| item = [[:d:Q12429940|Q12429940]]
+| desc = waterfall in Maharashtra, India
+| coordinates = {{Inline coordinates|19.482351|74.230064|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q122697286|Q122697286]]
+| desc = waterfalls in Kerala, India
+}}
+{{WLE India list row
+| item = [[:d:Q122761043|Q122761043]]
+| desc = waterfalls in Kerala, India
+}}
+{{WLE India list row
+| item = [[:d:Q107336322|Q107336322]]
+| desc = waterfall in Jammu, India
+| place = Reasi district
+| coordinates = {{Inline coordinates|33.113|74.788|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q137454063|Q137454063]]
+| desc = [[Waterfall|waterfall]] in [[East Singhbhum district]], [[India]]
+| place = East Singhbhum district
+| coordinates = {{Inline coordinates|22.575335|86.486851|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q124393113|Q124393113]]
+| desc = [[Waterfall|waterfall]] in [[Sundergarh district|Sundargarh district]], [[India]]
+| place = Sundargarh district
+| coordinates = {{Inline coordinates|22.055343|84.549227|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q135487666|Q135487666]]
+| image = [[File:Valara Waterfalls (4).jpg|center|128px]]
+| commonscat = Valara Waterfalls
+| desc = waterfalls in Kerala, India
+| place = [[:Category:Mannamkandam|Mannamkandam]]
+| coordinates = {{Inline coordinates|10.046389|76.839444|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q137285410|Q137285410]]
+| desc = [[Waterfall|waterfall]] in [[Cuttack district]], [[India]]
+| place = Cuttack district
+| coordinates = {{Inline coordinates|20.52436|85.207604|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q122760997|Q122760997]]
+| desc = waterfalls in Kerala, India
+| coordinates = {{Inline coordinates|9.824|76.693|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q136548638|Q136548638]]
+| image = [[File:Vattathil Waterfall Kalladathanni DSC 5539.jpg|center|128px]]
+| desc = A small waterfall in Ithikkara river, Kalladathanni, Kollam, Kerala, India
+| place = Kollam district
+| coordinates = {{Inline coordinates|8.853349|76.82653|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q137295666|Q137295666]]
+| desc = [[Waterfall|waterfall]] in [[Koraput district]], [[India]]
+| place = Koraput district
+| coordinates = {{Inline coordinates|18.902005|82.666804|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q135725883|Q135725883]]
+| image = [[File:The Silver Cascade.jpg|center|128px]]
+| commonscat = Silver Cascade Falls (Kodaikanal)
+| desc = waterfall in Tamil Nadu, India
+| place = Kodaikanal
+| coordinates = {{Inline coordinates|10.241944|77.510556|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q98940113|Q98940113]]
+| image = [[File:MEENVALLAM WATER FALLS - PALAKKAD KERALA.jpg|center|128px]]
+| desc = multi-tiered waterfall in Palakkad, Kerala, India
+| place = Palakkad district
+| coordinates = {{Inline coordinates|10.922519|76.590366|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q111937100|Q111937100]]
+| desc = waterfall in Meghalaya, India
+| coordinates = {{Inline coordinates|25.291231|91.67835|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q137368915|Q137368915]]
+| desc = [[Waterfall|waterfall]] in [[Sambalpur district]], [[India]]
+| place = Sambalpur district
+| coordinates = {{Inline coordinates|21.476025|83.858091|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q134519408|Q134519408]]
+| desc = waterfall in India
+| coordinates = {{Inline coordinates|20.005784|73.216265|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q109536175|Q109536175]]
+| desc = waterfall in Indore district, MP
+| coordinates = {{Inline coordinates|22.5758|75.9771|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q130701177|Q130701177]]
+| image = [[File:Waterfall Gandrak Tura West Garo Oct24 A7CR 03814.jpg|center|128px]]
+| commonscat = Gandrak Dare Falls
+| desc = Waterfall in Meghalaya, India
+| place = Tura
+| coordinates = {{Inline coordinates|25.520966|90.228095|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q136684621|Q136684621]]
+| image = [[File:Pradhanpat Waterfall.jpg|center|128px]]
+| commonscat = Pradhanpat Waterfall
+| desc = waterfall in Odisha, India
+| place = Debagarh district<br/>[[Odisha]]
+| coordinates = {{Inline coordinates|21.551158|84.736969|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q134614446|Q134614446]]
+| image = [[File:Rahatgarh waterfall.jpg|center|128px]]
+| desc = waterfall in Madhya Pradesh, India
+| coordinates = {{Inline coordinates|23.763703|78.397564|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q130391103|Q130391103]]
+| desc = a scenic destination in Dima Hasao, Assam
+| place = [[অসম|Assam]]
+| coordinates = {{Inline coordinates|25.716667|92.823333|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q134444643|Q134444643]]
+| desc = waterfall in Meghalaya, India
+| place = [[:Category:Cherrapunji|Cherrapunji]]
+| coordinates = {{Inline coordinates|25.293633|91.68344|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q108313518|Q108313518]]
+| image = [[File:Kattikkayam waterfalls, Kerala, India.jpg|center|128px]]
+| commonscat = Kattikkayam Falls
+| desc = Waterfall in Kottayam district
+| place = Kottayam district
+| coordinates = {{Inline coordinates|9.775862|76.808454|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q136440429|Q136440429]]
+| image = [[File:Jibhi Waterfall, Jibhi, Himachal Pradesh.jpg|center|128px]]
+| commonscat = Jibhi Waterfall
+| desc = waterfall located in Himachal Pradesh
+| place = [[हिमाचल प्रदेश|Himachal Pradesh]]
+| coordinates = {{Inline coordinates|31.579844|77.358103|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q131154842|Q131154842]]
+| image = [[File:Arasinagundi falls (49005932046).jpg|center|128px]]
+| commonscat = Arasinagundi Falls
+| desc = waterfall in Karnataka India
+| place = [[ಕರ್ನಾಟಕ|Karnataka]]
+| coordinates = {{Inline coordinates|13.866667|74.883333|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q139676552|Q139676552]]
+| desc = waterfalls
+| place = Koraput district
+| coordinates = {{Inline coordinates|18.543368|82.749678|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q137295662|Q137295662]]
+| desc = [[Waterfall|waterfall]] in [[Koraput district]], [[India]]
+| place = Koraput district
+| coordinates = {{Inline coordinates|18.800415|82.58221|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q135568242|Q135568242]]
+| desc = [[Waterfall|waterfall]] in [[India]]
+}}
+{{WLE India list row
+| item = [[:d:Q123859923|Q123859923]]
+| desc = Waterfall near to Vagamon
+| place = [[കേരളം|Kerala]]
+}}
+{{WLE India list row
+| item = [[:d:Q139570019|Q139570019]]
+| desc = Falls in Kannur district
+}}
+{{WLE India list row
+| item = [[:d:Q117307685|Q117307685]]
+| image = [[File:Chapanala Water Falls.jpg|center|128px]]
+| desc = [[Waterfall|waterfall]] in [[Nagaon]], [[India]]
+| place = Nagaon
+| coordinates = {{Inline coordinates|26.318987|92.911345|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q122149325|Q122149325]]
+| desc = waterfalls in Kerala, India
+| coordinates = {{Inline coordinates|9.8429|76.8552|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q135580760|Q135580760]]
+| desc = waterfall in Makkiyad, Wayanad district, Kerala, India
+| place = Mananthavady taluk
+| coordinates = {{Inline coordinates|11.728|75.886|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q137295657|Q137295657]]
+| desc = [[Waterfall|waterfall]] in [[East Singhbhum district]], [[India]]
+| place = East Singhbhum district
+| coordinates = {{Inline coordinates|22.679198|86.497795|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q135580712|Q135580712]]
+| desc = waterfall in Vaduvanchal, Wayanad district, Kerala, India
+| place = Sultan Bathery taluk
+| coordinates = {{Inline coordinates|11.52731|76.237451|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q137379918|Q137379918]]
+| desc = [[Waterfall|waterfall]] in [[Sambalpur district]], [[India]]
+| place = Sambalpur district
+| coordinates = {{Inline coordinates|21.466745|83.863894|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q97124520|Q97124520]]
+| image = [[File:Siddhanath ki Dari Falls.jpg|center|128px]]
+| commonscat = Siddhanath ki Dari Falls
+| desc = waterfall in Mirzapur district, Uttar Pradesh, India
+| place = Mirzapur district
+| coordinates = {{Inline coordinates|24.964473|82.821872|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q137454399|Q137454399]]
+| desc = [[Waterfall|waterfall]] in [[Rayagada district]], [[India]]
+| place = Rayagada district
+| coordinates = {{Inline coordinates|19.166262|83.519297|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q124394707|Q124394707]]
+| desc = [[Waterfall|waterfall]] in [[Jajpur district]], [[India]]
+| place = Jajpur district
+| coordinates = {{Inline coordinates|21.042404|85.894527|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q124397497|Q124397497]]
+| desc = waterfall in Chandrapur, Maharashtra India
+| coordinates = {{Inline coordinates|20.566782|79.531896|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q109539031|Q109539031]]
+| desc = waterfall in Jharkhand, India
+| place = Khunti district
+| coordinates = {{Inline coordinates|22.835603|85.164647|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q134520263|Q134520263]]
+| desc = waterfall in Meghalaya, India
+| place = [[Shillong]]
+| coordinates = {{Inline coordinates|25.559593|91.883809|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q136645775|Q136645775]]
+| desc = waterfall in Jharkhand, India
+| place = Lohardaga district
+| coordinates = {{Inline coordinates|23.597442|84.5456|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q116880740|Q116880740]]
+| image = [[File:Areekkal Waterfalls Koothattukulam 112553.jpg|center|128px]]
+| commonscat = Areekkal Falls
+| desc = waterfalls in Kerala, India
+| place = Ernakulam district
+| coordinates = {{Inline coordinates|9.9185|76.537167|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q104882870|Q104882870]]
+| desc = ayyappanov waterfalls അയ്യപ്പനോവ്‌ വെള്ളച്ചാട്ടം, Malappuram, Kerala
+}}
+{{WLE India list row
+| item = [[:d:Q98871351|Q98871351]]
+| desc = state protected monument of Gujarat
+| place = Junagadh district
+| coordinates = {{Inline coordinates|21.535278|70.529444|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q139040080|Q139040080]]
+| desc = waterfall in India
+| place = Kohima district
+| coordinates = {{Inline coordinates|25.591772|94.013272|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q137454370|Q137454370]]
+| desc = [[Waterfall|waterfall]] in [[Rayagada district]], [[India]]
+| place = Rayagada district
+| coordinates = {{Inline coordinates|19.185319|83.309253|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q124393102|Q124393102]]
+| desc = [[Waterfall|waterfall]] in [[Sundergarh district|Sundargarh district]], [[India]]
+| place = Sundargarh district
+| coordinates = {{Inline coordinates|22.365409|84.70897|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q120798685|Q120798685]]
+| commonscat = Anayadikuthu Waterfalls
+| desc = waterfalls in Kerala, India
+| place = [[Idukki|Idukki district]]
+| coordinates = {{Inline coordinates|9.964444|76.823333|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q98354222|Q98354222]]
+| commonscat = Paloor Kotta Falls
+| desc = waterfall in Kerala, India
+| coordinates = {{Inline coordinates|10.966111|76.153889|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q137454428|Q137454428]]
+| desc = [[Waterfall|waterfall]] in [[Rayagada district]], [[India]]
+| place = Rayagada district
+| coordinates = {{Inline coordinates|19.048437|83.523238|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q134520506|Q134520506]]
+| desc = waterfall in Jharkhand, India
+| place = Dhanbad district
+| coordinates = {{Inline coordinates|23.811232|86.326074|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q135526765|Q135526765]]
+| desc = [[Waterfall|waterfall]] in [[India]]
+}}
+{{WLE India list row
+| item = [[:d:Q130592618|Q130592618]]
+| desc = [[Waterfall|waterfall]] in [[India]]
+| coordinates = {{Inline coordinates|23.701641|92.635417|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q122421921|Q122421921]]
+| desc = waterfalls in Kerala, India
+}}
+{{WLE India list row
+| item = [[:d:Q12414222|Q12414222]]
+| commonscat = Aruvikkuzhi Waterfalls
+| desc = waterfall in India
+| place = Pallickathodu
+| coordinates = {{Inline coordinates|9.603333|76.667222|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q85773644|Q85773644]]
+| desc = [[Waterfall|waterfall]] in [[India]]
+}}
+{{WLE India list row
+| item = [[:d:Q85775051|Q85775051]]
+| desc = waterfall in Kollam, India
+}}
+{{WLE India list row
+| item = [[:d:Q15724210|Q15724210]]
+| desc = [[Waterfall|waterfall]] in [[Kalahandi district]], [[India]]
+| place = Kalahandi district
+}}
+{{WLE India list row
+| item = [[:d:Q15724826|Q15724826]]
+| desc = [[Waterfall|waterfall]] in [[Mayurbhanj district]], [[India]]
+| place = Mayurbhanj district
+}}
+{{WLE India list row
+| item = [[:d:Q60753064|Q60753064]]
+| desc = tourist attraction in Jammu and Kashmir, India
+| place = Poonch district
+| coordinates = {{Inline coordinates|33.6|74.4|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q28173787|Q28173787]]
+| desc = waterfall in India
+| place = Kollam district
+}}
+{{WLE India list row
+| item = [[:d:Q16133943|Q16133943]]
+| commonscat = Thommankuthu
+| desc = waterfall in India
+| place = [[Idukki|Idukki district]]
+| coordinates = {{Inline coordinates|9.9|76.7833|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q17027454|Q17027454]]
+| image = [[File:Vajrai.jpg|center|128px]]
+| commonscat = Vajrai Waterfall
+| desc = waterfall in Maharashtra, India
+| place = [[महाराष्ट्र|Maharashtra]]
+| coordinates = {{Inline coordinates|17.709|73.815|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q12459431|Q12459431]]
+| desc = waterfall in Meghalaya, India
+| place = East Khasi Hills district
+| coordinates = {{Inline coordinates|25.275676|91.686971|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q60760448|Q60760448]]
+| desc = waterfall in Mizoram, India
+| place = Serchhip district
+| coordinates = {{Inline coordinates|23.237|92.7491|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q13119949|Q13119949]]
+| desc = [[Waterfall|waterfall]] in [[Ratnagiri district]], [[India]]
+| place = Ratnagiri district
+| coordinates = {{Inline coordinates|17.076373|73.736468|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q115111128|Q115111128]]
+| desc = waterfall in Jharkhand, India
+| place = Dhanbad district
+| coordinates = {{Inline coordinates|23.710802|86.331735|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q67354989|Q67354989]]
+| desc = [[Waterfall|waterfall]] in Ward No. 17, Darjeeling municipality, [[India]]
+| place = Ward No. 17, Darjeeling municipality
+| coordinates = {{Inline coordinates|27.035343|88.258776|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q33155115|Q33155115]]
+| desc = [[Waterfall|waterfall]] in [[India]]
+| place = [[India]]
+| coordinates = {{Inline coordinates|24.833333|81.45|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q65326239|Q65326239]]
+| desc = waterfall in Maharashtra, India
+| coordinates = {{Inline coordinates|17.555144|73.513217|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q31858393|Q31858393]]
+| desc = waterfall in India
+| place = [[ಕರ್ನಾಟಕ|Karnataka]]
+| coordinates = {{Inline coordinates|13.491667|75.09|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q31858564|Q31858564]]
+| desc = waterfall in India
+| place = [[ಕರ್ನಾಟಕ|Karnataka]]
+| coordinates = {{Inline coordinates|13.105833|75.414722|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q12985880|Q12985880]]
+| desc = [[Waterfall|waterfall]] in [[India]]
+}}
+{{WLE India list row
+| item = [[:d:Q115706924|Q115706924]]
+| desc = waterfall in Arunachal Pradesh, India
+| place = [[Arunachal Pradesh]]<br/>Tawang district
+| coordinates = {{Inline coordinates|27.7762|91.9829|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q15723117|Q15723117]]
+| image = [[File:Hanumanagundi Falls.jpg|center|128px]]
+| commonscat = Hanumana Gundi Falls
+| desc = waterfall in Karnataka, India
+| place = Chikmagalur district
+| coordinates = {{Inline coordinates|13.269505|75.155384|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q19891553|Q19891553]]
+| desc = waterfall in Adilabad district, Telangana
+| place = [[తెలంగాణ|Telangana]]
+| coordinates = {{Inline coordinates|19.016667|78.583333|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q16911154|Q16911154]]
+| desc = waterfall in Karnataka, India
+| place = [[ಕರ್ನಾಟಕ|Karnataka]]
+}}
+{{WLE India list row
+| item = [[:d:Q48732917|Q48732917]]
+| desc = waterfall in India
+| place = Jagdalpur
+| coordinates = {{Inline coordinates|18.990814|81.793302|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q114712215|Q114712215]]
+| commonscat = Jhari Falls
+| desc = waterfall in Karnataka, India
+| coordinates = {{Inline coordinates|13.390556|75.721667|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q65325917|Q65325917]]
+| desc = waterfall in India
+| coordinates = {{Inline coordinates|17.111651|73.428465|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q31859478|Q31859478]]
+| image = [[File:Q31859478.jpg|center|128px]]
+| desc = Gundala Water Falls located in Mancherial, Asifabad District border Telangana India.
+| place = [[ఆంధ్రప్రదేశ్|Andhra Pradesh]]
+| coordinates = {{Inline coordinates|19.083333|79.224444|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q28180315|Q28180315]]
+| desc = waterfall in Arunachal Pradesh, India
+| coordinates = {{Inline coordinates|27.635072|91.732147|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q16135798|Q16135798]]
+| image = [[File:Kumbavuruty water falls2.jpg|center|128px]]
+| commonscat = Kumbhavurutty Falls
+| desc = waterfall in Kerala, India
+| place = Kollam district
+| coordinates = {{Inline coordinates|9.084722|77.172778|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q61363465|Q61363465]]
+| desc = [[Waterfall|waterfall]] in [[India]]
+| coordinates = {{Inline coordinates|17.243622|73.471348|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q115867670|Q115867670]]
+| image = [[File:Pawai Chaandee Waterfalls Madhya Pradesh 002.jpg|center|128px]]
+| commonscat = Pawai Waterfalls, Panna
+| desc = seasonal waterfall in eastern Madhya Pradesh
+| place = Panna district
+| coordinates = {{Inline coordinates|24.209467|80.190767|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q15650135|Q15650135]]
+| desc = waterfall in India
+| coordinates = {{Inline coordinates|16.519243|73.715388|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q12446528|Q12446528]]
+| desc = [[Waterfall|waterfall]] in [[India]]
+}}
+{{WLE India list row
+| item = [[:d:Q48730469|Q48730469]]
+| commonscat = Devkund Waterfall (Maharashtra)
+| desc = waterfall in Maharashtra, India
+| place = Raigad district
+| coordinates = {{Inline coordinates|18.4775|73.408611|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q28180334|Q28180334]]
+| desc = waterfall located in the place of Solan, Himachal Pradesh, India
+| coordinates = {{Inline coordinates|24.943513|83.046415|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q27929617|Q27929617]]
+| commonscat = Tiger Falls
+| desc = waterfall
+| coordinates = {{Inline coordinates|30.70494|77.89387|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q115341290|Q115341290]]
+| image = [[File:Shila Waterfall Zanskar Oct22 A7C 04348.jpg|center|128px]]
+| commonscat = Shila Waterfall
+| desc = waterfall in the north Indian territory of Ladakh
+| place = Zanskar district
+| coordinates = {{Inline coordinates|33.43178|76.89799|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q31696992|Q31696992]]
+| desc = [[Waterfall|waterfall]] in [[India]]
+}}
+{{WLE India list row
+| item = [[:d:Q33155231|Q33155231]]
+| desc = [[Waterfall|waterfall]] in [[India]]
+| place = [[India]]
+| coordinates = {{Inline coordinates|12.3|77.3|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q33155069|Q33155069]]
+| desc = [[Waterfall|waterfall]] in [[India]]
+| place = [[India]]
+| coordinates = {{Inline coordinates|24.65|83.183333|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q16894365|Q16894365]]
+| image = [[File:Beautiful Shivanasamudra Falls.jpg|center|128px]]
+| commonscat = Gaganachukki Falls
+| desc = waterfall in India
+| place = Malavalli Taluk
+| coordinates = {{Inline coordinates|12.293889|77.168611|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q65325849|Q65325849]]
+| desc = [[Waterfall|waterfall]] in [[India]]
+| coordinates = {{Inline coordinates|18.294555|73.305427|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q31859685|Q31859685]]
+| desc = waterfall in India
+| place = [[ಕರ್ನಾಟಕ|Karnataka]]
+| coordinates = {{Inline coordinates|15.622222|74.336111|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q31737766|Q31737766]]
+| desc = [[Waterfall|waterfall]] in [[India]]
+| coordinates = {{Inline coordinates|17.243951|73.729087|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q60756397|Q60756397]]
+| image = [[File:Sihaad Baba Waterfall, Reasi (J&K), India.jpg|center|128px]]
+| desc = waterfall in Reasi, Jammu and Kashmir
+| place = Reasi district
+| coordinates = {{Inline coordinates|33.14|74.55|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q15697564|Q15697564]]
+| image = [[File:Sissu Waterfall 2011 IMG 9682 (6890931693).jpg|center|128px]]
+| commonscat = Sissu Waterfall
+| desc = Waterfall in Himachal Pradesh, India
+| place = Lahaul and Spiti district
+| coordinates = {{Inline coordinates|32.466385|77.122033|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q28408082|Q28408082]]
+| commonscat = Dabhosa Waterfalls
+| desc = waterfall in Dabhosa, Maharashtra, India
+| place = Jawahar taluka
+| coordinates = {{Inline coordinates|20.003889|73.206833|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q65431357|Q65431357]]
+| image = [[File:Lakhaniya Dari.jpg|center|128px]]
+| desc = waterfall in Mirzapur district of Uttar Pradesh, India
+| coordinates = {{Inline coordinates|24.958889|83.008611|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q16873692|Q16873692]]
+| desc = waterfall in Tamil Nadu, India
+}}
+{{WLE India list row
+| item = [[:d:Q15653559|Q15653559]]
+| image = [[File:Patalpani waterfall.jpg|center|128px]]
+| commonscat = Patalpani Waterfall
+| desc = Waterfall in India
+| place = Madhya Pradesh
+| coordinates = {{Inline coordinates|22.5039|75.7987|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q16934919|Q16934919]]
+| desc = [[Waterfall|waterfall]] in [[India]]
+}}
+{{WLE India list row
+| item = [[:d:Q31374445|Q31374445]]
+| image = [[File:அங்குத்தி சுனை.jpg|center|128px]]
+| desc = [[Waterfall|waterfall]] in [[Tamil Nadu]], [[India]]
+| place = [[தமிழ்நாடு|Tamil Nadu]]
+}}
+{{WLE India list row
+| item = [[:d:Q12459227|Q12459227]]
+| desc = [[Waterfall|waterfall]] in [[Shillong]], [[India]]
+| place = [[Shillong]]
+| coordinates = {{Inline coordinates|25.577174|91.910165|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q115575095|Q115575095]]
+| desc = tourist destination near Sirsi, Karnataka
+| coordinates = {{Inline coordinates|14.797218|74.756987|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q31856933|Q31856933]]
+| desc = waterfall in India
+| place = Madhya Pradesh
+| coordinates = {{Inline coordinates|22.603056|76.081667|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q27929574|Q27929574]]
+| desc = waterfall in Rohtas district of Bihar
+| coordinates = {{Inline coordinates|24.890344|84.041814|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q12417334|Q12417334]]
+| desc = waterfall in Maharashtra, India
+| coordinates = {{Inline coordinates|17.423087|73.724988|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q19894966|Q19894966]]
+| desc = Waterfall in Telangana, India
+}}
+{{WLE India list row
+| item = [[:d:Q20573082|Q20573082]]
+| desc = waterfalls in Kerala, India
+}}
+{{WLE India list row
+| item = [[:d:Q31859529|Q31859529]]
+| desc = waterfall in India
+| place = [[ಕರ್ನಾಟಕ|Karnataka]]
+| coordinates = {{Inline coordinates|12.055|75.819167|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q19843212|Q19843212]]
+| image = [[File:Bogatha Water Falls.png|center|128px]]
+| commonscat = Bogatha Waterfall
+| desc = waterfall located in Koyaveerapuram G, Wazeedu Mandal, Jayashankar Bhupalpally district, Telangana
+| coordinates = {{Inline coordinates|18.4761|80.5|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q31859552|Q31859552]]
+| desc = waterfall in India
+| place = [[ಕರ್ನಾಟಕ|Karnataka]]
+| coordinates = {{Inline coordinates|12.073611|75.865|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q60773145|Q60773145]]
+| commonscat = Dokarichanchara Waterfalls
+| desc = Dokarichanchara Waterfalls
+| coordinates = {{Inline coordinates|19.620444|82.549833|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q33155057|Q33155057]]
+| desc = [[Waterfall|waterfall]] in [[India]]
+| place = [[India]]
+| coordinates = {{Inline coordinates|24.933333|75.566667|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q31859818|Q31859818]]
+| desc = waterfall in India
+| place = Jharkhand
+| coordinates = {{Inline coordinates|25.205833|87.725833|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q12446537|Q12446537]]
+| desc = waterfall in Maharashtra, India
+| coordinates = {{Inline coordinates|17.076383|73.7365|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q27929596|Q27929596]]
+| desc = waterfall
+}}
+{{WLE India list row
+| item = [[:d:Q27929620|Q27929620]]
+| image = [[File:Close view of Amritdhara Waterfall, Chhattisgarh. - panoramio.jpg|center|128px]]
+| commonscat = Amritdhara Waterfall
+| desc = waterfall in Chhattisgarh, India
+| place = Chhattisgarh
+| coordinates = {{Inline coordinates|23.333333|82.321389|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q28319963|Q28319963]]
+| desc = waterfall in the Valparai taluk, India
+}}
+{{WLE India list row
+| item = [[:d:Q28407996|Q28407996]]
+| desc = gaur Vellaiyan Falls in Tamil Nadu, India
+}}
+{{WLE India list row
+| item = [[:d:Q61367912|Q61367912]]
+| desc = [[Waterfall|waterfall]] in [[India]]
+}}
+{{WLE India list row
+| item = [[:d:Q48724714|Q48724714]]
+| desc = waterfall in Andhra Pradesh, India
+| coordinates = {{Inline coordinates|17.98991|82.47899|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q85801386|Q85801386]]
+| commonscat = Sita Falls
+| desc = waterfall in Jharkhand, India
+| place = Ranchi district
+| coordinates = {{Inline coordinates|23.341667|85.643889|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q65326089|Q65326089]]
+| desc = waterfall in Maharashtra, India
+| coordinates = {{Inline coordinates|17.261989|73.430852|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q31858327|Q31858327]]
+| desc = waterfall in India
+| place = [[ಕರ್ನಾಟಕ|Karnataka]]
+| coordinates = {{Inline coordinates|13.696667|75.018889|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q65288465|Q65288465]]
+| desc = [[Waterfall|waterfall]] in [[India]]
+}}
+{{WLE India list row
+| item = [[:d:Q13114847|Q13114847]]
+| desc = waterfall in Ernakulam
+| coordinates = {{Inline coordinates|10.197067|76.561078|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q12423476|Q12423476]]
+| image = [[File:Gandahati Waterfall.jpg|center|128px]]
+| commonscat = Gandahati Waterfall
+| desc = waterfall in Odisha, India
+| place = Gajapati district
+| coordinates = {{Inline coordinates|18.88925|84.270139|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q31382493|Q31382493]]
+| desc = [[Waterfall|waterfall]] in [[Thoppampatti block]], [[India]]
+| place = Thoppampatti block
+}}
+{{WLE India list row
+| item = [[:d:Q31857884|Q31857884]]
+| desc = waterfall in India
+| place = [[ಕರ್ನಾಟಕ|Karnataka]]
+| coordinates = {{Inline coordinates|13.842222|74.896667|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q65325756|Q65325756]]
+| desc = [[Waterfall|waterfall]] in [[India]]
+| coordinates = {{Inline coordinates|17.054383|73.440044|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q31857200|Q31857200]]
+| desc = waterfall in India
+| place = [[Uttarakhand]]
+| coordinates = {{Inline coordinates|29.431667|79.739722|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q15724775|Q15724775]]
+| desc = waterfall
+| place = Koraput district
+}}
+{{WLE India list row
+| item = [[:d:Q48725033|Q48725033]]
+| desc = Waterfall in India
+| place = Gondia district
+| coordinates = {{Inline coordinates|21.279172|80.572024|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q18387283|Q18387283]]
+| commonscat = Katiki Waterfalls
+| desc = waterfall in Andhra Pradesh, India
+| place = [[:Category:Alluri Sitharama Raju district|Alluri Sitharama Raju district]]
+| coordinates = {{Inline coordinates|18.279444|82.998889|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q48733013|Q48733013]]
+| desc = waterfall in Jagdalpur, India
+| place = Jagdalpur
+| coordinates = {{Inline coordinates|19.165234|81.663373|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q16919384|Q16919384]]
+| desc = waterfall in Karnataka, India
+| place = [[ಕರ್ನಾಟಕ|Karnataka]]
+| coordinates = {{Inline coordinates|12.475|75.479|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q19895826|Q19895826]]
+| desc = waterfall in Solan valley
+| place = [[हिमाचल प्रदेश|Himachal Pradesh]]
+| coordinates = {{Inline coordinates|32.336|77.218|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q16976932|Q16976932]]
+| desc = waterfall in Kerala, India
+| place = Thrissur district
+}}
+{{WLE India list row
+| item = [[:d:Q19805931|Q19805931]]
+| desc = [[Waterfall|waterfall]] in [[India]]
+| coordinates = {{Inline coordinates|18.7625|73.381389|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q31859729|Q31859729]]
+| desc = waterfall in India
+| place = [[ಕರ್ನಾಟಕ|Karnataka]]
+| coordinates = {{Inline coordinates|14.796667|74.541667|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q15650753|Q15650753]]
+| desc = waterfall in Maharashtra, India
+| coordinates = {{Inline coordinates|17.054383|73.440012|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q112108754|Q112108754]]
+| commonscat = Changey Falls
+| desc = waterfall in West Bengal, India
+| coordinates = {{Inline coordinates|27.11298|88.67867|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q31859369|Q31859369]]
+| desc = waterfall in India
+| place = [[Goa]]
+| coordinates = {{Inline coordinates|15.675|74.186111|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q31859749|Q31859749]]
+| desc = waterfall in India
+| place = [[ಕರ್ನಾಟಕ|Karnataka]]
+| coordinates = {{Inline coordinates|14.41|74.748056|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q66615360|Q66615360]]
+| image = [[File:Jalagamparai Falls (3976643944).jpg|center|128px]]
+| desc = [[Waterfall|waterfall]] in [[Tamil Nadu]], [[India]]
+| place = [[தமிழ்நாடு|Tamil Nadu]]
+}}
+{{WLE India list row
+| item = [[:d:Q15645797|Q15645797]]
+| image = [[File:Waterfall kapildhar.jpg|center|128px]]
+| desc = waterfall in India
+}}
+{{WLE India list row
+| item = [[:d:Q12977266|Q12977266]]
+| image = [[File:Main Falls From Thalavai House Hotel.jpg|center|128px]]
+| commonscat = Courtallam waterfalls
+| desc = waterfall in Tamil Nadu, India
+| coordinates = {{Inline coordinates|8.929444|77.269167|display=inline}}
+}}

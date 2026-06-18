@@ -1,0 +1,940 @@
+{{WLE India list row
+| item = [[:d:Q2639563|Q2639563]]
+| itemlabel = Tadoba-Andhari Tiger Reserve
+| image = [[File:Tiger at Tadoba.jpg|center|128px]]
+| commonscat = Tadoba Andhari Tiger Reserve
+| desc = tiger reserve and national park in Maharashtra, India
+| place = Chandrapur district
+| coordinates = {{Inline coordinates|20.267|79.4291|display=inline}}<br/>{{Inline coordinates|20.24873|79.42528|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2373398|Q2373398]]
+| itemlabel = Kali Tiger Reserve
+| image = [[File:Anshi National Park drive.jpg|center|128px]]
+| commonscat = Kali Tiger Reserve
+| desc = Protected area and tiger reserve in Karnataka, India
+| place = [[ಕರ್ನಾಟಕ|Karnataka]]<br/>Uttara Kannada District
+| coordinates = {{Inline coordinates|15.016667|74.383333|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q1427976|Q1427976]]
+| itemlabel = Indravati National Park
+| image = [[File:Bubalus arnee Kaziranga.jpg|center|128px]]
+| commonscat = Indravati National Park
+| desc = national park in Chhattisgarh, India
+| coordinates = {{Inline coordinates|19.333333|81|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q969593|Q969593]]
+| itemlabel = Kasu Brahmananda Reddy National Park
+| image = [[File:Kbrpark.jpg|center|128px]]
+| commonscat = Kasu Brahmananda Reddy National Park
+| desc = national park
+| place = [[హైదరాబాద్ / حیدرآباد|Hyderabad]]
+| coordinates = {{Inline coordinates|17.42|78.41|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q1544213|Q1544213]]
+| itemlabel = Great Himalayan National Park
+| image = [[File:Great Himalayan National Park, Kullu, Himachal.jpg|center|128px]]
+| commonscat = Great Himalayan National Park
+| desc = national park in India
+| place = [[हिमाचल प्रदेश|Himachal Pradesh]]
+| coordinates = {{Inline coordinates|31.804288|77.951021|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2720864|Q2720864]]
+| itemlabel = Pench National Park
+| commonscat = Pench National Park
+| desc = national park in India (Madhya Pradesh and Maharashtra)
+| place = Seoni district
+| coordinates = {{Inline coordinates|21.6716|79.3033|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q1544313|Q1544313]]
+| itemlabel = Rani Jhansi Marine National Park
+| image = [[File:Ritchies Archipelago locale.png|center|128px]]
+| desc = national park
+| coordinates = {{Inline coordinates|11.783333|92.666667|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2985788|Q2985788]]
+| itemlabel = Neora Valley National Park
+| image = [[File:Neora valley1.png|center|128px]]
+| commonscat = Neora Valley National Park
+| desc = national park in the state of West Bengal, India
+| coordinates = {{Inline coordinates|27.06|88.7|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2979693|Q2979693]]
+| itemlabel = Campbell Bay National Park
+| image = [[File:Nicobar Treeshrew (Tupaia nicobarica nicobarica).jpg|center|128px]]
+| desc = on Great Nicobar, India
+| coordinates = {{Inline coordinates|7.112778|93.761944|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q1194252|Q1194252]]
+| itemlabel = Eravikulam National Park
+| image = [[File:33 by N A Nazeer.JPG|center|128px]]
+| commonscat = Eravikulam National Park
+| desc = national park in India
+| place = [[Idukki|Idukki district]]<br/>Ernakulam district
+| coordinates = {{Inline coordinates|10.2|77.083|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2985390|Q2985390]]
+| itemlabel = Mukurthi National Park
+| image = [[File:Niltahr.jpg|center|128px]]
+| commonscat = Mukurthi National Park
+| desc = national park in Tamil Nadu, India
+| place = Nilgiris district
+| coordinates = {{Inline coordinates|11.266667|76.475|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q1466242|Q1466242]]
+| itemlabel = Ranthambore National Park
+| image = [[File:Ranthambore Fort Jain Temple.jpg|center|128px]]
+| commonscat = Ranthambore National Park
+| desc = national park in Rajasthan, India
+| place = Sawai Madhopur district
+| coordinates = {{Inline coordinates|26.01733|76.50257|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2604975|Q2604975]]
+| itemlabel = Madhav National Park
+| image = [[File:Madhav Natioinal Park.JPG|center|128px]]
+| commonscat = Madhav National Park
+| desc = national park in Madhya Pradesh, India
+| place = Madhya Pradesh
+| coordinates = {{Inline coordinates|25.466667|77.75|display=inline}}<br/>{{Inline coordinates|25.561667|77.678056|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q1815612|Q1815612]]
+| itemlabel = Namdapha National Park
+| image = [[File:Namdapha2.jpg|center|128px]]
+| commonscat = Namdapha National Park
+| desc = national park in Arunachal Pradesh, India
+| place = Changlang district
+| coordinates = {{Inline coordinates|27.649841|96.110294|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3058213|Q3058213]]
+| itemlabel = Desert National Park
+| image = [[File:Desert National Park (50861830528).jpg|center|128px]]
+| commonscat = Desert National Park
+| desc = national park in Rajasthan, India
+| place = Jaisalmer district<br/>Barmer district
+| coordinates = {{Inline coordinates|26.316667|70.516667|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2605019|Q2605019]]
+| itemlabel = Khangchendzonga National Park
+| image = [[File:Abhishek532 LamuneyValley.jpg|center|128px]]
+| commonscat = Khangchendzonga National Park
+| desc = national park in India
+| place = Mangan district
+| coordinates = {{Inline coordinates|27.6563|88.3123|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q949297|Q949297]]
+| itemlabel = Jim Corbett National Park
+| image = [[File:Elephants Grass Sal Dhikala Corbett Reserve Dec2019 R16 02266.jpg|center|128px]]
+| commonscat = Jim Corbett National Park
+| desc = national park in India
+| place = Nainital district
+| coordinates = {{Inline coordinates|29.533333|78.933333|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q1661434|Q1661434]]
+| itemlabel = Anaimalai Tiger Reserve
+| image = [[File:Jambu Malai 2.JPG|center|128px]]
+| commonscat = Anamalai Tiger Reserve
+| desc = Wildlife Sanctuary and National Park
+| place = Coimbatore district
+| coordinates = {{Inline coordinates|10.366944|77.125|display=inline}}<br/>{{Inline coordinates|10.416944|77.056667|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q1520200|Q1520200]]
+| itemlabel = Nagarhole National Park
+| image = [[File:Matriarch (50856298527).jpg|center|128px]]
+| commonscat = Nagarhole National Park
+| desc = national park in Karnataka, India
+| place = Kodagu district
+| coordinates = {{Inline coordinates|12.06|76.151111|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2372700|Q2372700]]
+| itemlabel = Mudumalai National Park
+| image = [[File:Elephant Female and Calf Mudumalai Mar21 DSC01384.jpg|center|128px]]
+| commonscat = Mudumalai National Park
+| desc = national park in Tamil Nadu, India
+| place = Nilgiris district
+| coordinates = {{Inline coordinates|11.6|76.5|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q1648266|Q1648266]]
+| itemlabel = Nanda Devi National Park
+| image = [[File:Nanda Devi.jpg|center|128px]]
+| commonscat = Nanda Devi National Park
+| desc = national park in India
+| place = Chamoli district
+| coordinates = {{Inline coordinates|30.418611|79.849722|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q1737898|Q1737898]]
+| itemlabel = Keibul Lamjao National Park
+| image = [[File:Sangai at the Keibullamjao National Park, Manipur.jpg|center|128px]]
+| commonscat = Keibul Lamjao National Park
+| desc = national park in India
+| place = [[Manipur]]
+| coordinates = {{Inline coordinates|24.4856|93.8402|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q1209353|Q1209353]]
+| itemlabel = Dibru-Saikhowa National Park
+| image = [[File:Dibru-Saikhowa National Park (2).jpg|center|128px]]
+| commonscat = Dibru-Saikhowa National Park
+| desc = national park in Assam, India
+| coordinates = {{Inline coordinates|27.649841|95.340294|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q1858071|Q1858071]]
+| itemlabel = Panna National Park
+| image = [[File:Panna National Park Map.jpg|center|128px]]
+| commonscat = Panna National Park
+| desc = national park in India
+| coordinates = {{Inline coordinates|24.730444|80.010222|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2989176|Q2989176]]
+| itemlabel = Orang National Park
+| image = [[File:Greater one-horned rhinoceros.jpg|center|128px]]
+| commonscat = Orang Tiger Reserve
+| desc = national park in the state of Assam, India
+| place = [[অসম|Assam]]
+| coordinates = {{Inline coordinates|26.61|92.36|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q1766106|Q1766106]]
+| itemlabel = Kudremukh
+| image = [[File:Kudremukh TheHorseFace.JPG|center|128px]]
+| commonscat = Kudremukh
+| desc = Indian national park
+| place = Chikmagalur district
+| coordinates = {{Inline coordinates|13.129511|75.268553|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2979723|Q2979723]]
+| itemlabel = Galathea National Park
+| image = [[File:Caloenas nicobarica - Kragentaube2.jpg|center|128px]]
+| desc = Indian national park
+| coordinates = {{Inline coordinates|6.923|93.833|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2985156|Q2985156]]
+| itemlabel = Kalesar National Park
+| image = [[File:Kalesar as seen by a Phone 01.jpg|center|128px]]
+| desc = park in Haryana, India
+| place = Yamunanagar district
+| coordinates = {{Inline coordinates|30.331944|77.551944|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q1604804|Q1604804]]
+| itemlabel = Hemis National Park
+| image = [[File:StokKangripiccrop.jpg|center|128px]]
+| commonscat = Hemis National Park
+| desc = national park in India
+| place = Leh district
+| coordinates = {{Inline coordinates|33.983333|77.433333|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2979712|Q2979712]]
+| itemlabel = Balpakram National Park
+| image = [[File:Muntjac deer.JPG|center|128px]]
+| commonscat = Balphakram National Park
+| desc = national park in India
+| place = South Garo Hills district
+| coordinates = {{Inline coordinates|25.5|90.75|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2663264|Q2663264]]
+| itemlabel = Betla National Park
+| image = [[File:Macaca mulatta in Guiyang.jpg|center|128px]]
+| commonscat = Betla National Park
+| desc = national park in India
+| place = South Chotanagpur division
+| coordinates = {{Inline coordinates|23.8878|84.1901|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2397554|Q2397554]]
+| itemlabel = Bhagwan Mahaveer Sanctuary and Mollem National Park
+| image = [[File:Mollem ticket sign.JPG|center|128px]]
+| commonscat = Bhagwan Mahaveer Sanctuary and Mollem National Park
+| desc = national park in Goa, India
+| place = South Goa District
+| coordinates = {{Inline coordinates|15.373611|74.258611|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2985148|Q2985148]]
+| itemlabel = Gorumara National Park
+| image = [[File:Gorumara Gateway Arnab Dutta.JPG|center|128px]]
+| commonscat = Gorumara National Park
+| desc = national park in northern West Bengal, India
+| coordinates = {{Inline coordinates|26.7|88.8|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q1480481|Q1480481]]
+| itemlabel = Kanha National Park
+| image = [[File:Axis axis Kanha 1.jpg|center|128px]]
+| commonscat = Kanha National Park
+| desc = national park in Madhya Pradesh, India
+| place = Madhya Pradesh
+| coordinates = {{Inline coordinates|22.2275|80.645|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2572177|Q2572177]]
+| itemlabel = Sariska Tiger Reserve
+| image = [[File:Deer in Sariska Reserve.jpg|center|128px]]
+| commonscat = Sariska Tiger Reserve
+| desc = protected area in India
+| place = Jaipur division
+| coordinates = {{Inline coordinates|27.3175|76.436944|display=inline}}<br/>{{Inline coordinates|27.32856|76.43319|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2985097|Q2985097]]
+| itemlabel = Sultanpur National Park
+| image = [[File:Sultanpur Bird Sanctuary, Haryana..JPG|center|128px]]
+| commonscat = Sultanpur National Park
+| desc = wildlife national park in Haryana, India
+| place = [[:Category:Gurgaon division|Gurgaon division]]
+| coordinates = {{Inline coordinates|28.4623|76.8899|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2580141|Q2580141]]
+| itemlabel = Bhitarkanika National Park
+| image = [[File:Bhitarkanika Mangroves Flora and Fauna 04.JPG|center|128px]]
+| commonscat = Bhitarkanika National Park
+| desc = national park in Odisha, India
+| place = Kendrapara district
+| coordinates = {{Inline coordinates|20.6625|86.9341|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2588520|Q2588520]]
+| itemlabel = Bannerghatta National Park
+| image = [[File:White tiger bangalore.jpg|center|128px]]
+| commonscat = Bannerghatta National Park
+| desc = National Park near Bengaluru
+| place = Bengaluru North district
+| coordinates = {{Inline coordinates|12.800833|77.575556|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2724481|Q2724481]]
+| itemlabel = Marine National Park, Gulf of Kutch
+| image = [[File:The Vast Expanse of Narara Sea Bed during Low Tide of Narara Marine National Park.jpg|center|128px]]
+| commonscat = Marine National Park, Gulf of Kutch
+| desc = National Park situated on the southern shore of the Gulf of Kutch in the Devbhumi Dwarka district of Gujarat state, India.
+| place = Devbhumi Dwarka district
+| coordinates = {{Inline coordinates|22.4667|69.6167|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2726467|Q2726467]]
+| itemlabel = Kutch Bustard Sanctuary
+| image = [[File:Sonchiriya.jpg|center|128px]]
+| desc = Kutch Bustard Sanctuary or Kachchh Great Indian Bustard Sanctuary, also known as Lala–Parjan Sanctuary, is located near Jakhau village in Nalia Taluka, Kutch District, Gujarat, India
+| place = Kutch district
+| coordinates = {{Inline coordinates|23.219|68.714|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2428291|Q2428291]]
+| itemlabel = Valmiki National Park
+| commonscat = Valmiki National Park
+| desc = National park and wildlife sanctuary in Bihar, India
+| place = Bihar
+| coordinates = {{Inline coordinates|27.0652|84.1793|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2667857|Q2667857]]
+| itemlabel = Salim Ali National Park
+| desc = national park in India
+| place = Srinagar
+| coordinates = {{Inline coordinates|34.081|74.804|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q1156717|Q1156717]]
+| itemlabel = Dachigam National Park
+| image = [[File:Sarband-kashmir.JPG|center|128px]]
+| commonscat = Dachigam National Park
+| desc = national park in India
+| place = [[Srinagar district]]
+| coordinates = {{Inline coordinates|34.14|75.02|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2989157|Q2989157]]
+| itemlabel = Nameri National Park
+| image = [[File:NAMERI NATIONAL PARK , ASSAM, INDIA, Wild Life.jpg|center|128px]]
+| commonscat = Nameri National Park
+| desc = national park in Assam, India
+| place = Sonitpur district
+| coordinates = {{Inline coordinates|27.01|92.79|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2669063|Q2669063]]
+| itemlabel = Vansda National Park
+| image = [[File:Vansda N Park6.jpg|center|128px]]
+| commonscat = Vansda National Park
+| desc = national park in Gujarat, India
+| place = Vansda Taluka
+| coordinates = {{Inline coordinates|20.7333|73.4667|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q1723746|Q1723746]]
+| itemlabel = Kanger Ghati National Park
+| image = [[File:Kanger valley12.JPG|center|128px]]
+| commonscat = Kanger Ghati National Park
+| desc = national Park near Jagdalpur
+| coordinates = {{Inline coordinates|18.832|82.011|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2985193|Q2985193]]
+| itemlabel = Singalila National Park
+| image = [[File:Singalila national park.jpg|center|128px]]
+| commonscat = Singalila National Park
+| desc = national park of India on the Singalila Ridge in Darjeeling district, West Bengal
+| place = [[Darjeeling district]]
+| coordinates = {{Inline coordinates|27.116667|88.066667|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q648907|Q648907]]
+| itemlabel = Sanjay Gandhi National Park
+| image = [[File:Sanjay Gandhi National Park.JPG|center|128px]]
+| commonscat = Sanjay Gandhi National Park
+| desc = national park in Mumbai, India
+| place = [[मुंबई|Mumbai]]
+| coordinates = {{Inline coordinates|19.25|72.9167|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3595683|Q3595683]]
+| itemlabel = Hazaribagh Wildlife Sanctuary
+| commonscat = Hazaribag Wildlife Sanctuary
+| desc = Wildlife sanctuary in Kharkhand, India
+| place = Jharkhand<br/>North Chotanagpur division
+| coordinates = {{Inline coordinates|24.139|85.366|display=inline}}<br/>{{Inline coordinates|24.1474|85.36|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3364527|Q3364527]]
+| itemlabel = Mahatma Gandhi Marine National Park
+| image = [[File:Jolly Boys Island 2010.jpg|center|128px]]
+| commonscat = Mahatma Gandhi Marine National Park
+| desc = national park of India
+| coordinates = {{Inline coordinates|11.570556|92.656944|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q532440|Q532440]]
+| itemlabel = Sundarbans National Park
+| image = [[File:Sundarban Tiger.jpg|center|128px]]
+| commonscat = Sundarbans National Park
+| desc = National Park, Tiger Reserve, and Biosphere Reserve in West Bengal, India
+| place = South 24 Parganas district
+| coordinates = {{Inline coordinates|21.75|88.75|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q5135742|Q5135742]]
+| itemlabel = Clouded Leopard National Park
+| desc = national park in Tripura, India
+| place = [[ত্রিপুরা|Tripura]]
+| coordinates = {{Inline coordinates|23.668222|91.322544|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3330156|Q3330156]]
+| itemlabel = Pampadum Shola National Park
+| image = [[File:Pampadumshola.jpg|center|128px]]
+| commonscat = Pampadum Shola National Park
+| desc = national park in Kerala, India
+| coordinates = {{Inline coordinates|10.143889|77.266944|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q14229383|Q14229383]]
+| itemlabel = Pin Valley National Park
+| image = [[File:Morning scene in Thuskeo Dhar.jpg|center|128px]]
+| commonscat = Pin Valley National Park
+| desc = national park in India
+| place = [[हिमाचल प्रदेश|Himachal Pradesh]]
+| coordinates = {{Inline coordinates|31.574167|77.588889|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q15266124|Q15266124]]
+| itemlabel = Phawngpui National Park
+| commonscat = Blue Mountain National Park
+| desc = national park in India
+| place = Saiha district
+| coordinates = {{Inline coordinates|22.666667|93.05|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3364480|Q3364480]]
+| itemlabel = Shirui National Park
+| image = [[File:Siroi Lily.jpg|center|128px]]
+| commonscat = Shirui National Park
+| desc = national park in Manipur, India
+| place = [[Manipur]]
+| coordinates = {{Inline coordinates|24.230833|94.230833|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3696259|Q3696259]]
+| itemlabel = Chandoli National Park
+| image = [[File:Oriental Garden Lizard or Bloodsucker.jpg|center|128px]]
+| commonscat = Chandoli National Park
+| desc = national park in India
+| place = [[महाराष्ट्र|Maharashtra]]
+| coordinates = {{Inline coordinates|17.191667|73.775|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q123439915|Q123439915]]
+| itemlabel = Kudremukh National Park
+| image = [[File:Kuduremukha-NationalPark Grassland.jpg|center|128px]]
+| commonscat = Kudremukh National Park
+| desc = national park in Karnataka, India
+| place = [[ಕರ್ನಾಟಕ|Karnataka]]
+| coordinates = {{Inline coordinates|13.25|75.2|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3092314|Q3092314]]
+| itemlabel = Mahavir Harina Vanasthali National Park
+| image = [[File:Common Hawk Cuckoo (Cuculus varius) in Hyderabad W IMG 7381.jpg|center|128px]]
+| commonscat = Mahavir Harina Vanasthali National Park
+| desc = national park in Hyderabad, India
+| place = Hyderabad district
+| coordinates = {{Inline coordinates|17.34|78.585833|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q181933|Q181933]]
+| itemlabel = Rajaji National Park
+| image = [[File:Safari at Rajaji National Park (Haridwar).jpg|center|128px]]
+| commonscat = Rajaji National Park
+| desc = national park
+| place = [[Uttarakhand]]
+| coordinates = {{Inline coordinates|30.083333|78.033333|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q337028|Q337028]]
+| itemlabel = Gir Forest
+| image = [[File:Gir lion-Gir forest,junagadh,gujarat,india.jpeg|center|128px]]
+| commonscat = Gir Forest National Park
+| desc = forest, national park, and wildlife sanctuary in Gujarat, India
+| place = Junagadh district
+| coordinates = {{Inline coordinates|21.13556|70.79667|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q5617576|Q5617576]]
+| itemlabel = Gulf of Mannar Marine National Park
+| image = [[File:Dugong.jpg|center|128px]]
+| desc = protected area of Indian coastline
+| place = [[தமிழ்நாடு|Tamil Nadu]]
+| coordinates = {{Inline coordinates|9.1375|79.4725|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3333420|Q3333420]]
+| itemlabel = Anamudi Shola National Park
+| image = [[File:Anamudi shola national park.JPG|center|128px]]
+| commonscat = Anamudi Shola National Park
+| desc = protected area in Idukki District, Kerala, South India
+| place = [[കേരളം|Kerala]]
+| coordinates = {{Inline coordinates|10.208333|77.083333|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3350362|Q3350362]]
+| itemlabel = Jaldapara National Park
+| image = [[File:Elephant safari.jpg|center|128px]]
+| commonscat = Jaldapara National Park
+| desc = national park in West Bengal, India
+| coordinates = {{Inline coordinates|26.628611|89.3775|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3174875|Q3174875]]
+| itemlabel = Nokrek National Park
+| commonscat = Nokrek National Park
+| desc = national park in Meghalaya, India
+| coordinates = {{Inline coordinates|25.533333|90.116667|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q727091|Q727091]]
+| itemlabel = Kishtwar National Park
+| commonscat = Kishtwar National Park
+| desc = national park in India
+| place = Jammu and Kashmir
+| coordinates = {{Inline coordinates|33.601111|75.992778|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q4208325|Q4208325]]
+| itemlabel = Qazinag National Park
+| desc = Kazinag Mountain
+| place = [[Jammu and Kashmir]]
+| coordinates = {{Inline coordinates|34.166667|74.033333|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3364473|Q3364473]]
+| itemlabel = Pench Tiger Reserve
+| image = [[File:Spotted deer grazing under the tree in afternoon sun.jpg|center|128px]]
+| commonscat = Pench National Park
+| desc = Madhya Pradesh, India
+| place = Madhya Pradesh
+| coordinates = {{Inline coordinates|21.693056|79.248333|display=inline}}<br/>{{Inline coordinates|21.6716|79.3033|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q22080908|Q22080908]]
+| itemlabel = Simbalbara National Park
+| desc = national Park in India
+| place = [[हिमाचल प्रदेश|Himachal Pradesh]]
+| coordinates = {{Inline coordinates|30.439|77.473|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q770855|Q770855]]
+| itemlabel = South Button Island National Park
+| image = [[File:Button Islands-South Button.png|center|128px]]
+| desc = national park
+| place = [[Andaman and Nicobar Islands]]
+| coordinates = {{Inline coordinates|12.223889|93.020278|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3091771|Q3091771]]
+| itemlabel = Ntangki National Park
+| desc = national park in India
+| place = Peren district
+| coordinates = {{Inline coordinates|25.56|93.45|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3364416|Q3364416]]
+| itemlabel = Mandla Plant Fossils National Park
+| image = [[File:Fossil2.jpg|center|128px]]
+| desc = national park in Dindori district, Madhya Pradesh, India
+| coordinates = {{Inline coordinates|23.110278|80.613611|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3364450|Q3364450]]
+| itemlabel = Gugamal National Park
+| image = [[File:Forest Owlet (Heteroglaux blewitti, Athene blewitti) in Melghat Tiger Reserve Maharashtra (2).jpg|center|128px]]
+| desc = national park in India
+| coordinates = {{Inline coordinates|21.405556|77.148611|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3523324|Q3523324]]
+| itemlabel = Karimpuzha National Park
+| desc = proposed national park in southern India
+| coordinates = {{Inline coordinates|11.275|76.423611|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3174893|Q3174893]]
+| itemlabel = Sri Venkateswara National Park
+| image = [[File:Sri Venkateswara National Park Tirumala Hills 01.jpg|center|128px]]
+| commonscat = Sri Venkateswara National Park
+| desc = national park in Andhra Pradesh, India
+| coordinates = {{Inline coordinates|13.7511|79.3378|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q253455|Q253455]]
+| itemlabel = Dudhwa National Park
+| image = [[File:DeerDudhwa Blue.jpg|center|128px]]
+| commonscat = Dudhwa National Park
+| desc = national park in Uttar Pradesh, India
+| place = [[उत्तर प्रदेश|Uttar Pradesh]]
+| coordinates = {{Inline coordinates|28.470872|80.699263|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q15839097|Q15839097]]
+| itemlabel = Nanda Devi and Valley of Flowers National Parks
+| image = [[File:Glimpse of Nanda Devi amidst the clouds from Valley of Flowers.jpg|center|128px]]
+| commonscat = Nanda Devi and Valley of Flowers National Parks
+| desc = National Park
+| place = [[Uttarakhand]]
+| coordinates = {{Inline coordinates|30.71667|79.66667|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q13116281|Q13116281]]
+| itemlabel = Karian Shola National Park
+| desc = Protected area in Tamil Nadu, India
+| coordinates = {{Inline coordinates|10.383333|77.083333|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q5215675|Q5215675]]
+| itemlabel = Dandeli National Park
+| desc = national park in the Western Ghats of India
+| place = Uttara Kannada District
+| coordinates = {{Inline coordinates|14.99|74.36|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q880724|Q880724]]
+| itemlabel = Blackbuck National Park
+| image = [[File:Antilope cervicapra from velavadar.JPG|center|128px]]
+| commonscat = Blackbuck National Park
+| desc = national park in India
+| place = Bhavnagar district
+| coordinates = {{Inline coordinates|22.033333|72|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q107112206|Q107112206]]
+| itemlabel = Raimona National Park
+| commonscat = Raimona National Park
+| desc = national park in the state of Assam, India
+| place = Kokrajhar district
+| coordinates = {{Inline coordinates|26.65972|89.97611|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q131465770|Q131465770]]
+| itemlabel = Guru Ghasidas - Tamor Pingla Tiger Reserve
+| desc = 56th Tiger reserve in India
+| place = Chhattisgarh
+| coordinates = {{Inline coordinates|23.601944|82.471944|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q31708713|Q31708713]]
+| itemlabel = Khirganga National Park
+| commonscat = Khirganga National Park
+| desc = national park in India
+| place = [[हिमाचल प्रदेश|Himachal Pradesh]]
+| coordinates = {{Inline coordinates|31.99343|77.510227|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q5252276|Q5252276]]
+| itemlabel = Dehing Patkai National Park
+| commonscat = Dehing Patkai National Park
+| desc = wildlife sanctuary in Assam, India
+| place = Tinsukia district
+| coordinates = {{Inline coordinates|27.331|95.526|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3091867|Q3091867]]
+| itemlabel = Mathikettan Shola National Park
+| image = [[File:Indian Elephant.jpeg|center|128px]]
+| commonscat = Mathikettan Shola National Park
+| desc = village in Idukki District, Kerala, India
+| place = [[Idukki|Idukki district]]
+| coordinates = {{Inline coordinates|10.033333|77.133333|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3091762|Q3091762]]
+| itemlabel = Mount Manipur National Park
+| image = [[File:Centaur Oakblue andamans at Mt Harriet National Park.jpg|center|128px]]
+| commonscat = Mount Harriet National Park
+| desc = Indian national park
+| place = Ferrargunj tehsil
+| coordinates = {{Inline coordinates|11.8074|92.7571|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q96401141|Q96401141]]
+| itemlabel = Rajiv Gandhi National Park
+| desc = national park in Andhra Pradesh, India
+| place = [[ఆంధ్రప్రదేశ్|Andhra Pradesh]]
+| coordinates = {{Inline coordinates|14.726944|78.560833|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3364465|Q3364465]]
+| itemlabel = Middle Button Island National Park
+| desc = Indian National Park
+| coordinates = {{Inline coordinates|12.275556|93.026111|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3364468|Q3364468]]
+| itemlabel = North Button Island National Park
+| image = [[File:Button Islands-North Button.png|center|128px]]
+| desc = national park in the Andaman and Nicobar Islands
+| coordinates = {{Inline coordinates|12.317222|93.068056|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q192764|Q192764]]
+| itemlabel = Kaziranga National Park
+| image = [[File:Indian Rhinoceros Rhinoceros unicornis by Dr. Raju Kasambe (5).JPG|center|128px]]
+| commonscat = Kaziranga National Park
+| desc = national park in the state of Assam, India
+| place = [[অসম|Assam]]
+| coordinates = {{Inline coordinates|26.666667|93.35|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7285897|Q7285897]]
+| itemlabel = Rajbari National Park
+| desc = national park in the Trishna Wildlife Sanctuary, Tripura, India
+| place = [[ত্রিপুরা|Tripura]]
+| coordinates = {{Inline coordinates|23.28|91.4|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q5589844|Q5589844]]
+| itemlabel = Govind Pashu Vihar National Park and Sanctuary
+| commonscat = Govind Wildlife Sanctuary and National Park
+| desc = Indian wildlife sanctuary
+| coordinates = {{Inline coordinates|31.1|78.29|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q134984377|Q134984377]]
+| itemlabel = Sikhna Jwhwlao National Park
+| desc = national park in Assam, India
+| place = Bodoland
+| coordinates = {{Inline coordinates|26.716967|90.295892|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q806310|Q806310]]
+| itemlabel = Bandhavgarh National Park
+| image = [[File:Tigress in Bandhavgarh NP.jpg|center|128px]]
+| commonscat = Bandhavgarh National Park
+| desc = national park
+| place = Umaria district
+| coordinates = {{Inline coordinates|23.699444|80.961944|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q605897|Q605897]]
+| itemlabel = Valley of Flowers National Park
+| image = [[File:"Flowers Blossom at Valley of Flowers Chamoli, India" 58.jpg|center|128px]]
+| commonscat = Valley of Flowers National Park
+| desc = national park in Uttarakhand, India
+| place = [[Uttarakhand]]
+| coordinates = {{Inline coordinates|30.73|79.6175|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3334361|Q3334361]]
+| itemlabel = Murlen National Park
+| desc = Indian national park
+| coordinates = {{Inline coordinates|23.616944|93.3|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q775202|Q775202]]
+| itemlabel = Saddle Peak National Park
+| image = [[File:Nth Andaman locale.png|center|128px]]
+| desc = national park
+| place = North and Middle Andaman district
+| coordinates = {{Inline coordinates|13.158611|93.005556|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q5597433|Q5597433]]
+| itemlabel = Grass Hills National Park
+| image = [[File:Grass Hills National Park.jpg|center|128px]]
+| desc = Indian protected area and national park
+| coordinates = {{Inline coordinates|10.341023|76.985643|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q506511|Q506511]]
+| itemlabel = Manas National Park
+| image = [[File:Capped langur in manas.jpg|center|128px]]
+| commonscat = Manas National Park
+| desc = national park in Assam, India
+| place = [[অসম|Assam]]
+| coordinates = {{Inline coordinates|26.716667|90.933333|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q665110|Q665110]]
+| itemlabel = Bandipur National Park
+| image = [[File:Large Chital herd at Bandipur National Park.jpg|center|128px]]
+| commonscat = Bandipur National Park
+| desc = national park in Karnataka, India
+| place = Chamarajanagar district
+| coordinates = {{Inline coordinates|11.664444|76.627222|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3092357|Q3092357]]
+| itemlabel = Van Vihar National Park
+| image = [[File:Alligator at Van Vihar National Park.jpg|center|128px]]
+| commonscat = Van Vihar National Park
+| desc = national park in Madhya Pradesh, India
+| place = Bhopal district
+| coordinates = {{Inline coordinates|23.22948|77.36977|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3092341|Q3092341]]
+| itemlabel = Sanjay National Park
+| image = [[File:Oriolus xanthornus, Black-hooded Oriole, India 2013.jpg|center|128px]]
+| commonscat = Sanjay National Park
+| desc = National park in Madhya Pradesh, India
+| coordinates = {{Inline coordinates|23.968611|81.655278|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q176792|Q176792]]
+| itemlabel = Silent Valley National Park
+| image = [[File:Silent Valley National Park greenary.jpg|center|128px]]
+| commonscat = Silent Valley National Park
+| desc = national park in Kerala, India
+| coordinates = {{Inline coordinates|11.133333|76.466667|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q235878|Q235878]]
+| itemlabel = Kevladev National Park
+| image = [[File:Keoladeo Ghana National Park, Bharatpur, Rajasthan, India.jpg|center|128px]]
+| commonscat = Keoladeo National Park
+| desc = National park and bird sanctuary in Rajasthan, India
+| place = Bharatpur district
+| coordinates = {{Inline coordinates|27.166667|77.516667|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3143047|Q3143047]]
+| itemlabel = Mouling National Park
+| image = [[File:Tragopan blythii01.jpg|center|128px]]
+| desc = national park in Arunachal Pradesh, India
+| coordinates = {{Inline coordinates|28.583333|94.866667|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q733659|Q733659]]
+| itemlabel = Satpura National Park
+| image = [[File:Satpura1.jpg|center|128px]]
+| commonscat = Satpura National Park
+| desc = national park
+| place = Narmadapuram district
+| coordinates = {{Inline coordinates|22.495|78.231|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q31708488|Q31708488]]
+| itemlabel = Inderkilla National Park
+| desc = national park in Himachal Pradesh, India
+| place = [[हिमाचल प्रदेश|Himachal Pradesh]]
+| coordinates = {{Inline coordinates|32.23|77.41|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3092307|Q3092307]]
+| itemlabel = Mrugavani National Park
+| image = [[File:Daboia head.jpg|center|128px]]
+| commonscat = Mrugavani National Park
+| desc = national park of India
+| coordinates = {{Inline coordinates|17.357778|78.341111|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q648548|Q648548]]
+| itemlabel = Guindy National Park
+| image = [[File:Guindy national park.jpg|center|128px]]
+| commonscat = Guindy National Park
+| desc = national park in Chennai, India
+| coordinates = {{Inline coordinates|13.00259|80.23079|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q763034|Q763034]]
+| itemlabel = Nawegaon National Park
+| commonscat = Nawegaon National Park
+| desc = national park in India
+| place = Gondia district
+| coordinates = {{Inline coordinates|20.933333|80.166667|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q548153|Q548153]]
+| itemlabel = Periyar National Park
+| image = [[File:Periyar National Park 01.jpg|center|128px]]
+| commonscat = Periyar National Park
+| desc = National park and wildlife sanctuary in Kerala, India
+| place = [[കേരളം|Kerala]]
+| coordinates = {{Inline coordinates|9.5775|77.18|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q18129185|Q18129185]]
+| itemlabel = Papikonda National Park
+| desc = wildlife sanctuary in east and west Godavari of Andhra Pradesh.
+| place = [[ఆంధ్రప్రదేశ్|Andhra Pradesh]]
+| coordinates = {{Inline coordinates|17.483|81.4856|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q61529|Q61529]]
+| itemlabel = Simlipal National Park
+| image = [[File:Palpala River near lulung, Similipal National Park.jpg|center|128px]]
+| commonscat = Simlipal National Park
+| desc = national park in India
+| place = Mayurbhanj district
+| coordinates = {{Inline coordinates|21.75|86.33|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3696260|Q3696260]]
+| itemlabel = Palani Hills Wildlife Sanctuary and National Park
+| image = [[File:Palani Hills-C.jpg|center|128px]]
+| desc = protected area in India
+| coordinates = {{Inline coordinates|10.245278|77.523889|display=inline}}
+}}

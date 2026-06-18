@@ -1,0 +1,89 @@
+{{WLE India list row
+| item = [[:d:Q22771835|Q22771835]]
+| itemlabel = Gulf of Mannar
+| commonscat = Gulf of Mannar
+| desc = biosphere reserve in India
+| coordinates = {{Inline coordinates|8.81|78.63|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q124973096|Q124973096]]
+| itemlabel = Seshachalam Hills biosphere
+| desc = Seshachalam Hills Biosphere Reserve is a UNESCO-recognized biosphere located in the Eastern Ghats of Andhra Pradesh, India,
+}}
+{{WLE India list row
+| item = [[:d:Q3595505|Q3595505]]
+| itemlabel = Agasthyamala Biosphere Reserve
+| commonscat = Agasthyamala Biosphere Reserve
+| desc = Indian Biosphere Reserve
+| coordinates = {{Inline coordinates|8.703|77.235361|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q1648266|Q1648266]]
+| itemlabel = Nanda Devi National Park
+| image = [[File:Nanda Devi.jpg|center|128px]]
+| commonscat = Nanda Devi National Park
+| desc = national park in India
+| place = Chamoli district
+| coordinates = {{Inline coordinates|30.418611|79.849722|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q5142237|Q5142237]]
+| itemlabel = Cold Desert
+| desc = biosphere reserve in India
+}}
+{{WLE India list row
+| item = [[:d:Q7122045|Q7122045]]
+| itemlabel = Pachmarhi Biosphere Reserve
+| commonscat = Pachmarhi Biosphere Reserve
+| desc = Biosphere reserve in India | designated in 2009
+| coordinates = {{Inline coordinates|22.183|77.783|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3530830|Q3530830]]
+| itemlabel = Nilgiri Biosphere Reserve
+| image = [[File:Doddabetta view.jpg|center|128px]]
+| commonscat = Nilgiri Biosphere Reserve
+| desc = International biosphere reserve of India
+| coordinates = {{Inline coordinates|11.67|76.54|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q5599625|Q5599625]]
+| itemlabel = Great Nicobar Biosphere Reserve
+| commonscat = Great Nicobar Biosphere Reserve
+| desc = Reserve on the island of Great Nicobar
+| coordinates = {{Inline coordinates|7.05|93.775|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q16058035|Q16058035]]
+| itemlabel = Achanakmar-Amarkantak Biosphere Reserve
+| desc = biosphere reserves in India
+| place = Chhattisgarh<br/>Madhya Pradesh
+| coordinates = {{Inline coordinates|22.1086|81.7481|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q22806742|Q22806742]]
+| itemlabel = Nokrek
+| desc = Biosphere reserve in India | designated in 2009
+| coordinates = {{Inline coordinates|25.4855|90.338|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q106625198|Q106625198]]
+| itemlabel = Pachmari Biosphere Reserve
+| image = [[File:Pachmari.jpg|center|128px]]
+| desc = [[Biosphere reserve|biosphere reserve]] in [[Hoshangabad district|Narmadapuram district]], [[India]]
+| place = Narmadapuram district
+}}
+{{WLE India list row
+| item = [[:d:Q54833564|Q54833564]]
+| itemlabel = Similipal Biosphere Reserve
+| desc = Biosphere Reserve in India
+}}
+{{WLE India list row
+| item = [[:d:Q605897|Q605897]]
+| itemlabel = Valley of Flowers National Park
+| image = [[File:"Flowers Blossom at Valley of Flowers Chamoli, India" 58.jpg|center|128px]]
+| commonscat = Valley of Flowers National Park
+| desc = national park in Uttarakhand, India
+| place = [[Uttarakhand]]
+| coordinates = {{Inline coordinates|30.73|79.6175|display=inline}}
+}}

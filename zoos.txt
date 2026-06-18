@@ -1,0 +1,476 @@
+{{WLE India list row
+| item = [[:d:Q69535915|Q69535915]]
+| itemlabel = Ostrich Farm, Saifai, Etawah
+| desc = zoo in Saifai, Uttar Pradesh
+| place = Saifai<br/>Etawah district
+| coordinates = {{Inline coordinates|26.962433|78.957484|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q138081793|Q138081793]]
+| itemlabel = Himalayan Zoological Park, Sikkim
+| image = [[File:Himalayan Zoological Park, at Bulbulay in Sikkim 04.jpg|center|128px]]
+| desc = zoo in Sikkim
+| place = [[Gangtok]]
+}}
+{{WLE India list row
+| item = [[:d:Q3523523|Q3523523]]
+| itemlabel = Mysore Zoo
+| image = [[File:Entrance of Mysore Zoo.jpg|center|128px]]
+| commonscat = Mysore Zoo
+| desc = zoo in Mysore, India
+| place = [[Mysore]]
+| coordinates = {{Inline coordinates|12.3008|76.6677|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q118107423|Q118107423]]
+| itemlabel = Menjor Multipurpose Research Centre and Unity Park
+| image = [[File:A traditional Meitei temple dedicated to God Pakhangba in the MMRC & Unity Park (Menjor Multipurpose Research Centre and Unity Park), Khangabok, Thoubal district, Kangleipak (Manipur).jpg|center|128px]]
+| commonscat = Menjor Multipurpose Research Centre and Unity Park
+| desc = research centre and unity park in Manipur, India
+| place = Thoubal district<br/>[[:Category:Khangabok|Khangabok]]<br/>[[Manipur]]
+| coordinates = {{Inline coordinates|24.61895|94.01788|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q6697780|Q6697780]]
+| itemlabel = Nawab Wajid Ali Shah Prani Udyan
+| desc = Zoo in Lucknow, India
+| coordinates = {{Inline coordinates|26.84607|80.95463|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q61368132|Q61368132]]
+| itemlabel = Siddharth Garden and Zoo
+| image = [[File:Gate of Siddharth Garden and Zoo, Aurangabad.jpg|center|128px]]
+| commonscat = Siddhartha Garden and Zoo
+| desc = zoo in Aurangabad, India
+| place = [[Aurangabad]]
+| coordinates = {{Inline coordinates|19.87926|75.31484|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q81036087|Q81036087]]
+| itemlabel = Bhagwan Birsa Biological Park
+| commonscat = Bhagwan Birsa Biological Park
+| desc = Zoo and park located in India
+| place = Jharkhand
+| coordinates = {{Inline coordinates|23.458|85.457|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q128033608|Q128033608]]
+| itemlabel = Q128033608
+| commonscat = Pradyuman Zoological Park
+| desc = [[Zoo|zoo]] in [[Gujarat]], [[India]]
+| place = [[ગુજરાત|Gujarat]]
+}}
+{{WLE India list row
+| item = [[:d:Q6755206|Q6755206]]
+| itemlabel = Marble Palace Zoo
+| desc = zoo in Kolkata, India
+| coordinates = {{Inline coordinates|22.582|88.3595|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7136009|Q7136009]]
+| itemlabel = Parassinikkadavu Snake Park
+| image = [[File:Parassinikkadavu Snake Park.JPG|center|128px]]
+| commonscat = Parassinikkadavu Snake Park
+| desc = Snake Park in Kerala, south India
+| coordinates = {{Inline coordinates|11.9902|75.3893|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q4746784|Q4746784]]
+| itemlabel = Amirthi Zoological Park
+| desc = Tourist attraction in india.
+| coordinates = {{Inline coordinates|12.732363|79.056673|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q22080053|Q22080053]]
+| itemlabel = Sajjangarh Biological Park
+| commonscat = Sajjangarh Biological Park
+| desc = Zoological garden located in Udaipur, Rajasthan, India
+| place = Rajasthan
+| coordinates = {{Inline coordinates|24.593184|73.649726|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7785508|Q7785508]]
+| itemlabel = Thiruvananthapuram Zoo
+| image = [[File:Thiruvananthapuram Zoo.jpg|center|128px]]
+| commonscat = Trivandrum Zoo
+| desc = zoo in Kerala, India
+| coordinates = {{Inline coordinates|8.51173|76.955|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3346440|Q3346440]]
+| itemlabel = Alipore Zoological Gardens
+| image = [[File:Alipore Zoological Garden - Kolkata 2011-05-03 2548.JPG|center|128px]]
+| commonscat = Alipore Zoological Gardens
+| desc = zoo situated in Kolkata, India
+| place = Ward No. 74, Kolkata Municipal Corporation
+| coordinates = {{Inline coordinates|22.535913|88.332053|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2723997|Q2723997]]
+| itemlabel = Rajiv Gandhi Zoological Park
+| commonscat = Rajiv Gandhi Zoological Park, Pune
+| desc = zoo in Pune, India
+| place = [[पुणे|Pune]]
+| coordinates = {{Inline coordinates|18.452906|73.861175|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q138667725|Q138667725]]
+| itemlabel = Jambu Zoo
+| desc = Zoo in India
+| coordinates = {{Inline coordinates|32.791927|74.892688|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q5087827|Q5087827]]
+| itemlabel = Chhatbir Zoo
+| image = [[File:Chattbir Zoo Chandigarh Entance.JPG|center|128px]]
+| commonscat = Chhatbir Zoo
+| desc = zoo in Chandigarh, India
+| coordinates = {{Inline coordinates|30.6036|76.7928|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q48724223|Q48724223]]
+| itemlabel = Kurumbapatti Zoological Park
+| image = [[File:Mycteria leucocephala 2.jpg|center|128px]]
+| commonscat = Kurumbampatty Zoological Park
+| desc = zoo in Tamil Nadu, India
+| place = Tamil Nadu
+| coordinates = {{Inline coordinates|11.744153|78.170944|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7586332|Q7586332]]
+| itemlabel = Sri Venkateswara Zoological Park
+| commonscat = Sri Venkateswara Zoological Park
+| desc = zoo in Andhra Pradesh, India
+| coordinates = {{Inline coordinates|13.6249|79.3646|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3495905|Q3495905]]
+| itemlabel = Padmaja Naidu Himalayan Zoological Park
+| image = [[File:Padmaja Naidu Himalayan Zoological Park in Darjeeling.jpg|center|128px]]
+| commonscat = Padmaja Naidu Himalayan Zoological Park
+| desc = zoological park in Darjeeling
+| place = [[दार्जिलिङ|Darjeeling]]
+| coordinates = {{Inline coordinates|27.05861|88.254405|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q48725172|Q48725172]]
+| itemlabel = Tata Steel Zoological Park
+| commonscat = Tata Steel Zoological Park
+| desc = zoo in Jharkhand, India
+| place = Jamshedpur
+| coordinates = {{Inline coordinates|22.81461|86.195925|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q47462824|Q47462824]]
+| itemlabel = Nagaland Zoological Park
+| commonscat = Nagaland Zoological Park
+| desc = zoo in India
+| place = Dimapur district
+| coordinates = {{Inline coordinates|25.853371|93.724281|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7798287|Q7798287]]
+| itemlabel = Thrissur Zoo
+| image = [[File:Brahminy Kite at Thrissur Zoo.jpg|center|128px]]
+| commonscat = Thrissur Zoo
+| desc = zoo in Thrissur, Kerala, India
+| coordinates = {{Inline coordinates|10.53|76.2228|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q16999992|Q16999992]]
+| itemlabel = Warangal Zoo
+| desc = zoo in Warangal, Telangana
+| coordinates = {{Inline coordinates|17.992778|79.558889|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q24952457|Q24952457]]
+| itemlabel = Gorewada Zoo
+| commonscat = Gorewada Rescue Centre
+| desc = zoo in Maharashtra, India
+| place = [[महाराष्ट्र|Maharashtra]]
+}}
+{{WLE India list row
+| item = [[:d:Q24942915|Q24942915]]
+| itemlabel = Dr. Shyama Prasad Mukharjee Surat Municipal Zoo
+| desc = zoo in Gujarat, India
+| place = [[ગુજરાત|Gujarat]]
+}}
+{{WLE India list row
+| item = [[:d:Q18125200|Q18125200]]
+| itemlabel = Gopalpur Zoo
+| desc = zoo in Gopalpur, Himachal Pradesh, India
+| coordinates = {{Inline coordinates|32.1389|76.449|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q20892053|Q20892053]]
+| itemlabel = Indian Zoos and Botanical Gardens
+| desc = Wikivoyage travel topic
+}}
+{{WLE India list row
+| item = [[:d:Q108689584|Q108689584]]
+| itemlabel = Kamla Nehru Zoological Garden
+| image = [[File:Ahmedabad2007-325.JPG|center|128px]]
+| commonscat = Kamla Nehru Zoological Garden
+| desc = zoo in Ahmedabad, India
+| place = [[Ahmedabad]]
+| coordinates = {{Inline coordinates|23.00758|72.60443|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3493970|Q3493970]]
+| itemlabel = Nehru Zoological Park
+| image = [[File:Hyderabad zoo.jpg|center|128px]]
+| commonscat = Nehru Zoological Park
+| desc = zoo located near Mir Alam Tank in Hyderabad, Telangana, India
+| place = [[హైదరాబాద్ / حیدرآباد|Hyderabad]]
+| coordinates = {{Inline coordinates|17.351111|78.449722|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q647587|Q647587]]
+| itemlabel = Arignar Anna Zoological Park
+| image = [[File:VandalurZoo 18Aug2012 Aviary Walkway5.JPG|center|128px]]
+| commonscat = Arignar Anna Zoological Park
+| desc = zoo in Vandalur, Tamil Nadu, India
+| place = Chengalpattu district
+| coordinates = {{Inline coordinates|12.885|80.0953|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q15243715|Q15243715]]
+| itemlabel = Maharajbagh zoo
+| image = [[File:A view of Maharajbag, Nagpur.jpg|center|128px]]
+| commonscat = Maharajbag Zoo
+| desc = zoo in Nagpur, Maharashtra, India
+| place = [[Nagpur]]
+| coordinates = {{Inline coordinates|21.143521|79.076462|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q130365128|Q130365128]]
+| itemlabel = Kanan Pendari Zoo
+| commonscat = Kanan Pendari Zoo
+| desc = zoo in Bilaspur district, Chhattisgarh, India
+| place = Takhatpur tehsil
+| coordinates = {{Inline coordinates|22.112|82.062|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q4941423|Q4941423]]
+| itemlabel = Bondla Wildlife Sanctuary
+| commonscat = Bondla Wildlife Sanctuary
+| desc = wildlife sanctuary in Goa, India
+| coordinates = {{Inline coordinates|15.4268|74.1136|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7418426|Q7418426]]
+| itemlabel = Sanjay Gandhi Biological Park
+| commonscat = Sanjay Gandhi Jaivik Udyan
+| desc = zoo in Bihar, India
+| coordinates = {{Inline coordinates|25.596513|85.099304|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2774335|Q2774335]]
+| itemlabel = Sakkarbaug Zoological Garden
+| commonscat = Sakkarbaug Zoological Garden
+| desc = zoo in Gujarat, India
+| place = Junagadh district
+| coordinates = {{Inline coordinates|21.542|70.465|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7256608|Q7256608]]
+| itemlabel = Pt. G.B. Pant High Altitude Zoo, Nainital
+| commonscat = Pt. G.B. Pant High Altitude Zoo, Nainital
+| desc = zoo in India
+| coordinates = {{Inline coordinates|29.381|79.469|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q140089691|Q140089691]]
+| itemlabel = Mehsi Zoo Safari
+| desc = zoo in Bihar, India
+}}
+{{WLE India list row
+| item = [[:d:Q21930126|Q21930126]]
+| itemlabel = VOC park and zoo
+| commonscat = VOC Park
+| desc = zoological garden and amusement park located in Coimbatore, Tamil Nadu
+| coordinates = {{Inline coordinates|11.005718|76.970914|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q6025038|Q6025038]]
+| itemlabel = Indira Gandhi Zoological Park
+| image = [[File:Gavialis gangeticus -Indira Gandhi Zoological Park, Visakhapatnam, India-8.jpg|center|128px]]
+| commonscat = Indira Gandhi Zoological Park
+| desc = zoo in Visakhapatnam, India
+| coordinates = {{Inline coordinates|17.7691|83.35|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3276955|Q3276955]]
+| itemlabel = Assam State Zoo cum Botanical Garden
+| commonscat = Guwahati Zoo
+| desc = zoo in Guwahati, India
+| place = [[গুৱাহাটী|Guwahati]]
+| coordinates = {{Inline coordinates|26.1632|91.7868|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q24038908|Q24038908]]
+| itemlabel = Kamla Nehru Prani Sangrahalay
+| commonscat = Indore Zoo
+| desc = zoo in India
+| coordinates = {{Inline coordinates|22.702|75.88|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q2275145|Q2275145]]
+| itemlabel = Nandankanan Zoological Park
+| image = [[File:Nandankanan, Bhubaneswar, Odisha.jpg|center|128px]]
+| commonscat = Nandankanan Zoological Park
+| desc = zoo and botanical garden in Bhubaneswar, Odisha, India
+| coordinates = {{Inline coordinates|20.399965|85.814703|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q7859688|Q7859688]]
+| itemlabel = Tyavarekoppa Lion and Tiger Safari
+| commonscat = Tyavarekoppa Lion and Tiger Reserve
+| desc = Safari park in Karnataka, India
+| place = Shimoga district
+| coordinates = {{Inline coordinates|13.973863|75.493988|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q6165969|Q6165969]]
+| itemlabel = Jawaharlal Nehru Biological Park
+| commonscat = Jawaharlal Nehru Biological Park
+| desc = zoo in Jharkhand, India
+}}
+{{WLE India list row
+| item = [[:d:Q15229182|Q15229182]]
+| itemlabel = Jaipur Zoo
+| image = [[File:Peacock the beauty.jpg|center|128px]]
+| commonscat = Jaipur Zoo
+| desc = Zoo in Jaipur, Rajasthan
+| coordinates = {{Inline coordinates|26.912236|75.821436|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q107079912|Q107079912]]
+| itemlabel = Nandanvan Jungle Safari
+| image = [[File:Nandan Van Zoo and Safari Naya Raipur.png|center|128px]]
+| commonscat = Nandanvan Jungle Safari
+| desc = zoo in Atal Nagar-Nava Raipur, India
+| place = Atal Nagar-Nava Raipur
+| coordinates = {{Inline coordinates|21.0985|81.7778|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q128034611|Q128034611]]
+| itemlabel = Jungle Mahal Zoological Park
+| image = [[File:Junglemahal Zoological Park.jpg|center|128px]]
+| commonscat = Junglemahal Zoological Park
+| desc = a zoological park in West Bengal, India
+| place = Jhargram subdivision
+| coordinates = {{Inline coordinates|22.448897|87.020327|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q107094445|Q107094445]]
+| itemlabel = Gandhi Zoological Park
+| commonscat = Gandhi Zoological Park
+| desc = zoo in Madhya Pradesh, India
+| place = Gwalior district
+| coordinates = {{Inline coordinates|26.209997|78.169398|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q3364809|Q3364809]]
+| itemlabel = National Zoological Park Delhi
+| image = [[File:Delhi Zoo.jpg|center|128px]]
+| commonscat = National Zoological Park Delhi
+| desc = national Zoo at Delhi
+| coordinates = {{Inline coordinates|28.604436|77.246198|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q127985773|Q127985773]]
+| itemlabel = Q127985773
+| commonscat = Nahargarh Biological Park
+| desc = [[Zoo|zoo]] in [[Rajasthan]], [[India]]
+| place = Rajasthan
+}}
+{{WLE India list row
+| item = [[:d:Q647766|Q647766]]
+| itemlabel = Jijamata Udyaan
+| image = [[File:1 041 one of the gates of Rani baugh.JPG|center|128px]]
+| commonscat = Jijamata Udyan
+| desc = zoo in Mumbai, India
+| place = [[मुंबई|Mumbai]]
+| coordinates = {{Inline coordinates|18.978115|72.836746|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q105438385|Q105438385]]
+| itemlabel = Bannerghatta Biological Park
+| desc = zoo in Bannerghatta, Bengaluru
+}}
+{{WLE India list row
+| item = [[:d:Q59587500|Q59587500]]
+| itemlabel = Shaheed Ashfaq Ullah Khan Prani Udyan
+| desc = zoo in Gorakhpur, Uttar Pradesh, India
+| place = Gorakhpur
+| coordinates = {{Inline coordinates|26.719256|83.408421|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q113011987|Q113011987]]
+| itemlabel = Machia Biological Park
+| desc = zoo in Rajasthan, India
+| coordinates = {{Inline coordinates|26.304167|72.979444|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q24945533|Q24945533]]
+| itemlabel = Maitri Baagh Zoo
+| image = [[File:Maitri bagh4 (cropped).JPG|center|128px]]
+| commonscat = Maitri Baagh Zoo
+| desc = zoo in Bhilai, India
+| place = Bhilai
+| coordinates = {{Inline coordinates|21.169708|81.353814|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q108527080|Q108527080]]
+| itemlabel = Himalayan Nature Park Kufri
+| commonscat = Himalayan Nature Park Kufri
+| desc = [[Zoo|zoo]] in [[Himachal Pradesh]], [[India]], from 1992
+| place = [[हिमाचल प्रदेश|Himachal Pradesh]]
+| coordinates = {{Inline coordinates|31.1035|77.2454|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q108698185|Q108698185]]
+| itemlabel = Patiala Zoo
+| commonscat = Patiala Zoo
+| desc = zoo in India
+| place = [[ਪੰਜਾਬ|Punjab]]
+}}
+{{WLE India list row
+| item = [[:d:Q19893153|Q19893153]]
+| itemlabel = Rohtak Zoo
+| commonscat = Rohtak Zoo
+| desc = zoo in India
+| place = [[हरियाणा|Haryana]]
+| coordinates = {{Inline coordinates|28.8789|76.6358|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q4731647|Q4731647]]
+| itemlabel = Kanpur Zoological Park
+| image = [[File:Kanpur Zoological Park (97640).jpg|center|128px]]
+| commonscat = Kanpur Zoo
+| desc = zoo in Kanpur, India
+| coordinates = {{Inline coordinates|26.502922|80.303403|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q5617187|Q5617187]]
+| itemlabel = Gulab Bagh and Zoo
+| image = [[File:GulabBagh.jpg|center|128px]]
+| commonscat = Gulab Bagh and Zoo
+| desc = Udaipur, Rajasthan
+| place = Udaipur district
+| coordinates = {{Inline coordinates|24.571389|73.692778|display=inline}}
+}}
+{{WLE India list row
+| item = [[:d:Q128015910|Q128015910]]
+| itemlabel = Q128015910
+| commonscat = Sayaji Baug Zoo
+| desc = [[Zoo|zoo]] in [[Gujarat]], [[India]]
+| place = [[ગુજરાત|Gujarat]]
+}}
+{{WLE India list row
+| item = [[:d:Q85795742|Q85795742]]
+| itemlabel = Rajgir Zoo Safari
+| commonscat = Rajgir Zoo Safari
+| desc = zoo in Bihar, India
+}}
